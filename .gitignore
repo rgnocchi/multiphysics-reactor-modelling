@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OpenMC generated files
+statepoint.*.h5
+summary.h5
+source.*.h5
+particle_*.h5
+tracks.h5
+
+# Simulation results
+results/*
+!results/.gitkeep
+
+# Nuclear data
+*.h5
+*.hdf5
+cross_sections.xml
+
+# Local environment
+.env
+.vscode/

@@ -1,0 +1,16 @@
+name: openmc-env
+channels:
+  - conda-forge
+dependencies:
+  - pandas
+  - ipykernel
+  - jupyterlab
+  - matplotlib
+  - scipy
+  - openmc
+  - numpy
+  - h5py
+variables:
+  OPENMC_CROSS_SECTIONS: 
+    /home/riccardo/nuclear_data/endfb-viii.0/endfb-viii.0-hdf5/cross_sections.xml
+prefix: /home/riccardo/miniforge3/envs/openmc-env
