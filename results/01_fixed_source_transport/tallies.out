@@ -1,0 +1,1720 @@
+ ===================>     TALLY 1: NEUTRON SPECTRUM     <===================
+
+ Cell 1
+   Incoming Energy [1e-05, 1.1481536214968817e-05)
+     Total Material
+       Flux                                 1.1454e-06 +/- 2.42563e-07
+   Incoming Energy [1.1481536214968817e-05, 1.3182567385564074e-05)
+     Total Material
+       Flux                                 7.41008e-07 +/- 1.92423e-07
+   Incoming Energy [1.3182567385564074e-05, 1.5135612484362071e-05)
+     Total Material
+       Flux                                 1.86637e-06 +/- 3.79857e-07
+   Incoming Energy [1.5135612484362071e-05, 1.7378008287493764e-05)
+     Total Material
+       Flux                                 3.17902e-06 +/- 5.01654e-07
+   Incoming Energy [1.7378008287493764e-05, 1.9952623149688786e-05)
+     Total Material
+       Flux                                 4.31684e-06 +/- 4.66427e-07
+   Incoming Energy [1.9952623149688786e-05, 2.290867652767775e-05)
+     Total Material
+       Flux                                 4.34938e-06 +/- 5.73151e-07
+   Incoming Energy [2.290867652767775e-05, 2.6302679918953814e-05)
+     Total Material
+       Flux                                 5.32996e-06 +/- 7.51252e-07
+   Incoming Energy [2.6302679918953814e-05, 3.0199517204020192e-05)
+     Total Material
+       Flux                                 5.89447e-06 +/- 7.02233e-07
+   Incoming Energy [3.0199517204020192e-05, 3.467368504525317e-05)
+     Total Material
+       Flux                                 8.77659e-06 +/- 9.72521e-07
+   Incoming Energy [3.467368504525317e-05, 3.9810717055349695e-05)
+     Total Material
+       Flux                                 1.29006e-05 +/- 1.38119e-06
+   Incoming Energy [3.9810717055349695e-05, 4.5708818961487516e-05)
+     Total Material
+       Flux                                 1.39284e-05 +/- 1.13331e-06
+   Incoming Energy [4.5708818961487516e-05, 5.248074602497723e-05)
+     Total Material
+       Flux                                 1.95539e-05 +/- 1.30781e-06
+   Incoming Energy [5.248074602497723e-05, 6.0255958607435806e-05)
+     Total Material
+       Flux                                 2.6535e-05 +/- 1.87361e-06
+   Incoming Energy [6.0255958607435806e-05, 6.918309709189363e-05)
+     Total Material
+       Flux                                 3.2748e-05 +/- 1.98987e-06
+   Incoming Energy [6.918309709189363e-05, 7.943282347242822e-05)
+     Total Material
+       Flux                                 4.58386e-05 +/- 2.80426e-06
+   Incoming Energy [7.943282347242822e-05, 9.120108393559096e-05)
+     Total Material
+       Flux                                 5.39289e-05 +/- 2.76214e-06
+   Incoming Energy [9.120108393559096e-05, 0.00010471285480508996)
+     Total Material
+       Flux                                 7.74831e-05 +/- 3.43942e-06
+   Incoming Energy [0.00010471285480508996, 0.00012022644346174131)
+     Total Material
+       Flux                                 0.000101781 +/- 4.25212e-06
+   Incoming Energy [0.00012022644346174131, 0.00013803842646028838)
+     Total Material
+       Flux                                 0.000144631 +/- 4.71069e-06
+   Incoming Energy [0.00013803842646028838, 0.00015848931924611142)
+     Total Material
+       Flux                                 0.000182584 +/- 6.87608e-06
+   Incoming Energy [0.00015848931924611142, 0.00018197008586099826)
+     Total Material
+       Flux                                 0.000247834 +/- 8.72105e-06
+   Incoming Energy [0.00018197008586099826, 0.00020892961308540387)
+     Total Material
+       Flux                                 0.000308337 +/- 8.62034e-06
+   Incoming Energy [0.00020892961308540387, 0.000239883291901949)
+     Total Material
+       Flux                                 0.000417979 +/- 9.243e-06
+   Incoming Energy [0.000239883291901949, 0.0002754228703338166)
+     Total Material
+       Flux                                 0.000535892 +/- 1.13816e-05
+   Incoming Energy [0.0002754228703338166, 0.00031622776601683794)
+     Total Material
+       Flux                                 0.000734587 +/- 1.27704e-05
+   Incoming Energy [0.00031622776601683794, 0.0003630780547701014)
+     Total Material
+       Flux                                 0.000956513 +/- 1.45393e-05
+   Incoming Energy [0.0003630780547701014, 0.0004168693834703355)
+     Total Material
+       Flux                                 0.00126729 +/- 1.89981e-05
+   Incoming Energy [0.0004168693834703355, 0.00047863009232263805)
+     Total Material
+       Flux                                 0.00162479 +/- 1.97095e-05
+   Incoming Energy [0.00047863009232263805, 0.0005495408738576248)
+     Total Material
+       Flux                                 0.00216876 +/- 2.19542e-05
+   Incoming Energy [0.0005495408738576248, 0.000630957344480193)
+     Total Material
+       Flux                                 0.00286971 +/- 2.79172e-05
+   Incoming Energy [0.000630957344480193, 0.0007244359600749898)
+     Total Material
+       Flux                                 0.00380338 +/- 3.17433e-05
+   Incoming Energy [0.0007244359600749898, 0.0008317637711026709)
+     Total Material
+       Flux                                 0.00489578 +/- 4.0142e-05
+   Incoming Energy [0.0008317637711026709, 0.0009549925860214359)
+     Total Material
+       Flux                                 0.00646051 +/- 4.22792e-05
+   Incoming Energy [0.0009549925860214359, 0.0010964781961431851)
+     Total Material
+       Flux                                 0.0085469 +/- 5.63164e-05
+   Incoming Energy [0.0010964781961431851, 0.0012589254117941675)
+     Total Material
+       Flux                                 0.0111328 +/- 6.87009e-05
+   Incoming Energy [0.0012589254117941675, 0.001445439770745928)
+     Total Material
+       Flux                                 0.014723 +/- 6.99649e-05
+   Incoming Energy [0.001445439770745928, 0.0016595869074375598)
+     Total Material
+       Flux                                 0.0191112 +/- 7.80656e-05
+   Incoming Energy [0.0016595869074375598, 0.0019054607179632462)
+     Total Material
+       Flux                                 0.0248866 +/- 9.88411e-05
+   Incoming Energy [0.0019054607179632462, 0.002187761623949552)
+     Total Material
+       Flux                                 0.0325184 +/- 0.000123919
+   Incoming Energy [0.002187761623949552, 0.0025118864315095794)
+     Total Material
+       Flux                                 0.0425163 +/- 0.000140826
+   Incoming Energy [0.0025118864315095794, 0.0028840315031266055)
+     Total Material
+       Flux                                 0.0555004 +/- 0.000173549
+   Incoming Energy [0.0028840315031266055, 0.003311311214825911)
+     Total Material
+       Flux                                 0.0716468 +/- 0.000189604
+   Incoming Energy [0.003311311214825911, 0.0038018939632056127)
+     Total Material
+       Flux                                 0.092978 +/- 0.000230289
+   Incoming Energy [0.0038018939632056127, 0.004365158322401657)
+     Total Material
+       Flux                                 0.119725 +/- 0.00027201
+   Incoming Energy [0.004365158322401657, 0.005011872336272719)
+     Total Material
+       Flux                                 0.154462 +/- 0.000338517
+   Incoming Energy [0.005011872336272719, 0.005754399373371567)
+     Total Material
+       Flux                                 0.198991 +/- 0.000372463
+   Incoming Energy [0.005754399373371567, 0.006606934480075957)
+     Total Material
+       Flux                                 0.254347 +/- 0.000458669
+   Incoming Energy [0.006606934480075957, 0.007585775750291836)
+     Total Material
+       Flux                                 0.322991 +/- 0.000558234
+   Incoming Energy [0.007585775750291836, 0.008709635899560805)
+     Total Material
+       Flux                                 0.408668 +/- 0.00062193
+   Incoming Energy [0.008709635899560805, 0.01)
+     Total Material
+       Flux                                 0.514368 +/- 0.000738443
+   Incoming Energy [0.01, 0.01148153621496883)
+     Total Material
+       Flux                                 0.644085 +/- 0.000823909
+   Incoming Energy [0.01148153621496883, 0.013182567385564075)
+     Total Material
+       Flux                                 0.798417 +/- 0.00119229
+   Incoming Energy [0.013182567385564075, 0.015135612484362071)
+     Total Material
+       Flux                                 0.979947 +/- 0.0012016
+   Incoming Energy [0.015135612484362071, 0.017378008287493744)
+     Total Material
+       Flux                                 1.19145 +/- 0.00162443
+   Incoming Energy [0.017378008287493744, 0.01995262314968879)
+     Total Material
+       Flux                                 1.42988 +/- 0.00193235
+   Incoming Energy [0.01995262314968879, 0.022908676527677724)
+     Total Material
+       Flux                                 1.69431 +/- 0.00210896
+   Incoming Energy [0.022908676527677724, 0.026302679918953815)
+     Total Material
+       Flux                                 1.97993 +/- 0.00230434
+   Incoming Energy [0.026302679918953815, 0.03019951720402016)
+     Total Material
+       Flux                                 2.26228 +/- 0.00270478
+   Incoming Energy [0.03019951720402016, 0.034673685045253165)
+     Total Material
+       Flux                                 2.54128 +/- 0.00293859
+   Incoming Energy [0.034673685045253165, 0.03981071705534969)
+     Total Material
+       Flux                                 2.78344 +/- 0.00331965
+   Incoming Energy [0.03981071705534969, 0.04570881896148747)
+     Total Material
+       Flux                                 2.96891 +/- 0.00338033
+   Incoming Energy [0.04570881896148747, 0.05248074602497723)
+     Total Material
+       Flux                                 3.06001 +/- 0.0035964
+   Incoming Energy [0.05248074602497723, 0.060255958607435746)
+     Total Material
+       Flux                                 3.04411 +/- 0.00344956
+   Incoming Energy [0.060255958607435746, 0.06918309709189363)
+     Total Material
+       Flux                                 2.91136 +/- 0.0032181
+   Incoming Energy [0.06918309709189363, 0.07943282347242814)
+     Total Material
+       Flux                                 2.66201 +/- 0.00325911
+   Incoming Energy [0.07943282347242814, 0.09120108393559097)
+     Total Material
+       Flux                                 2.30365 +/- 0.0025527
+   Incoming Energy [0.09120108393559097, 0.10471285480508985)
+     Total Material
+       Flux                                 1.88064 +/- 0.00226055
+   Incoming Energy [0.10471285480508985, 0.12022644346174131)
+     Total Material
+       Flux                                 1.44449 +/- 0.00201004
+   Incoming Energy [0.12022644346174131, 0.13803842646028838)
+     Total Material
+       Flux                                 1.03604 +/- 0.00146462
+   Incoming Energy [0.13803842646028838, 0.15848931924611143)
+     Total Material
+       Flux                                 0.69952 +/- 0.00114503
+   Incoming Energy [0.15848931924611143, 0.18197008586099825)
+     Total Material
+       Flux                                 0.447808 +/- 0.000934888
+   Incoming Energy [0.18197008586099825, 0.2089296130854041)
+     Total Material
+       Flux                                 0.285225 +/- 0.000617539
+   Incoming Energy [0.2089296130854041, 0.239883291901949)
+     Total Material
+       Flux                                 0.19033 +/- 0.000463459
+   Incoming Energy [0.239883291901949, 0.27542287033381635)
+     Total Material
+       Flux                                 0.143504 +/- 0.000413576
+   Incoming Energy [0.27542287033381635, 0.31622776601683794)
+     Total Material
+       Flux                                 0.12362 +/- 0.000406973
+   Incoming Energy [0.31622776601683794, 0.363078054770101)
+     Total Material
+       Flux                                 0.115739 +/- 0.000392254
+   Incoming Energy [0.363078054770101, 0.41686938347033553)
+     Total Material
+       Flux                                 0.111386 +/- 0.000415816
+   Incoming Energy [0.41686938347033553, 0.47863009232263803)
+     Total Material
+       Flux                                 0.10985 +/- 0.000360534
+   Incoming Energy [0.47863009232263803, 0.5495408738576248)
+     Total Material
+       Flux                                 0.108096 +/- 0.000351864
+   Incoming Energy [0.5495408738576248, 0.630957344480193)
+     Total Material
+       Flux                                 0.105668 +/- 0.000416049
+   Incoming Energy [0.630957344480193, 0.7244359600749891)
+     Total Material
+       Flux                                 0.103267 +/- 0.000414935
+   Incoming Energy [0.7244359600749891, 0.8317637711026709)
+     Total Material
+       Flux                                 0.101275 +/- 0.000379636
+   Incoming Energy [0.8317637711026709, 0.9549925860214349)
+     Total Material
+       Flux                                 0.0996263 +/- 0.000349214
+   Incoming Energy [0.9549925860214349, 1.096478196143185)
+     Total Material
+       Flux                                 0.0981425 +/- 0.000408052
+   Incoming Energy [1.096478196143185, 1.2589254117941662)
+     Total Material
+       Flux                                 0.0974228 +/- 0.000377807
+   Incoming Energy [1.2589254117941662, 1.4454397707459279)
+     Total Material
+       Flux                                 0.0972404 +/- 0.000351159
+   Incoming Energy [1.4454397707459279, 1.6595869074375598)
+     Total Material
+       Flux                                 0.0958422 +/- 0.00029898
+   Incoming Energy [1.6595869074375598, 1.9054607179632443)
+     Total Material
+       Flux                                 0.0951405 +/- 0.000353053
+   Incoming Energy [1.9054607179632443, 2.1877616239495516)
+     Total Material
+       Flux                                 0.094749 +/- 0.000377965
+   Incoming Energy [2.1877616239495516, 2.511886431509577)
+     Total Material
+       Flux                                 0.0934085 +/- 0.000372001
+   Incoming Energy [2.511886431509577, 2.8840315031266055)
+     Total Material
+       Flux                                 0.0931936 +/- 0.000341927
+   Incoming Energy [2.8840315031266055, 3.3113112148259076)
+     Total Material
+       Flux                                 0.0928236 +/- 0.000348855
+   Incoming Energy [3.3113112148259076, 3.801893963205613)
+     Total Material
+       Flux                                 0.0933526 +/- 0.000345998
+   Incoming Energy [3.801893963205613, 4.365158322401657)
+     Total Material
+       Flux                                 0.0926486 +/- 0.00038139
+   Incoming Energy [4.365158322401657, 5.011872336272725)
+     Total Material
+       Flux                                 0.0917824 +/- 0.000295014
+   Incoming Energy [5.011872336272725, 5.754399373371567)
+     Total Material
+       Flux                                 0.0913122 +/- 0.000378338
+   Incoming Energy [5.754399373371567, 6.606934480075951)
+     Total Material
+       Flux                                 0.0911956 +/- 0.000376749
+   Incoming Energy [6.606934480075951, 7.585775750291836)
+     Total Material
+       Flux                                 0.0916444 +/- 0.000425832
+   Incoming Energy [7.585775750291836, 8.709635899560796)
+     Total Material
+       Flux                                 0.0914559 +/- 0.000340615
+   Incoming Energy [8.709635899560796, 10)
+     Total Material
+       Flux                                 0.0914172 +/- 0.00034338
+   Incoming Energy [10, 11.481536214968818)
+     Total Material
+       Flux                                 0.0907738 +/- 0.000309976
+   Incoming Energy [11.481536214968818, 13.182567385564074)
+     Total Material
+       Flux                                 0.0917237 +/- 0.000339139
+   Incoming Energy [13.182567385564074, 15.135612484362072)
+     Total Material
+       Flux                                 0.0911236 +/- 0.000351155
+   Incoming Energy [15.135612484362072, 17.378008287493763)
+     Total Material
+       Flux                                 0.0909659 +/- 0.000332173
+   Incoming Energy [17.378008287493763, 19.952623149688787)
+     Total Material
+       Flux                                 0.09091 +/- 0.000357501
+   Incoming Energy [19.952623149688787, 22.908676527677702)
+     Total Material
+       Flux                                 0.0907962 +/- 0.000364823
+   Incoming Energy [22.908676527677702, 26.302679918953814)
+     Total Material
+       Flux                                 0.0907399 +/- 0.000374473
+   Incoming Energy [26.302679918953814, 30.19951720402013)
+     Total Material
+       Flux                                 0.0910484 +/- 0.000355053
+   Incoming Energy [30.19951720402013, 34.673685045253166)
+     Total Material
+       Flux                                 0.0912293 +/- 0.000375525
+   Incoming Energy [34.673685045253166, 39.81071705534969)
+     Total Material
+       Flux                                 0.0912975 +/- 0.000327285
+   Incoming Energy [39.81071705534969, 45.708818961487516)
+     Total Material
+       Flux                                 0.0913368 +/- 0.00033555
+   Incoming Energy [45.708818961487516, 52.48074602497723)
+     Total Material
+       Flux                                 0.0916867 +/- 0.000373714
+   Incoming Energy [52.48074602497723, 60.25595860743569)
+     Total Material
+       Flux                                 0.0921821 +/- 0.000318268
+   Incoming Energy [60.25595860743569, 69.18309709189363)
+     Total Material
+       Flux                                 0.0913227 +/- 0.000356898
+   Incoming Energy [69.18309709189363, 79.43282347242805)
+     Total Material
+       Flux                                 0.0914764 +/- 0.000341304
+   Incoming Energy [79.43282347242805, 91.20108393559097)
+     Total Material
+       Flux                                 0.0916203 +/- 0.000319111
+   Incoming Energy [91.20108393559097, 104.71285480508985)
+     Total Material
+       Flux                                 0.0919755 +/- 0.000315
+   Incoming Energy [104.71285480508985, 120.22644346174131)
+     Total Material
+       Flux                                 0.0917803 +/- 0.000312038
+   Incoming Energy [120.22644346174131, 138.03842646028838)
+     Total Material
+       Flux                                 0.091321 +/- 0.000348726
+   Incoming Energy [138.03842646028838, 158.48931924611108)
+     Total Material
+       Flux                                 0.0914007 +/- 0.000343154
+   Incoming Energy [158.48931924611108, 181.97008586099827)
+     Total Material
+       Flux                                 0.0914105 +/- 0.000360924
+   Incoming Energy [181.97008586099827, 208.92961308540364)
+     Total Material
+       Flux                                 0.092457 +/- 0.000328644
+   Incoming Energy [208.92961308540364, 239.88329190194898)
+     Total Material
+       Flux                                 0.0919115 +/- 0.000354685
+   Incoming Energy [239.88329190194898, 275.4228703338163)
+     Total Material
+       Flux                                 0.0922532 +/- 0.000348317
+   Incoming Energy [275.4228703338163, 316.22776601683796)
+     Total Material
+       Flux                                 0.0921687 +/- 0.000401811
+   Incoming Energy [316.22776601683796, 363.078054770101)
+     Total Material
+       Flux                                 0.0919742 +/- 0.000348688
+   Incoming Energy [363.078054770101, 416.8693834703355)
+     Total Material
+       Flux                                 0.092259 +/- 0.000360479
+   Incoming Energy [416.8693834703355, 478.630092322638)
+     Total Material
+       Flux                                 0.0922332 +/- 0.000331455
+   Incoming Energy [478.630092322638, 549.5408738576238)
+     Total Material
+       Flux                                 0.0923421 +/- 0.000371776
+   Incoming Energy [549.5408738576238, 630.957344480193)
+     Total Material
+       Flux                                 0.0929842 +/- 0.000343974
+   Incoming Energy [630.957344480193, 724.4359600749891)
+     Total Material
+       Flux                                 0.0923738 +/- 0.000330904
+   Incoming Energy [724.4359600749891, 831.7637711026708)
+     Total Material
+       Flux                                 0.0927619 +/- 0.00034572
+   Incoming Energy [831.7637711026708, 954.9925860214349)
+     Total Material
+       Flux                                 0.0930065 +/- 0.000358189
+   Incoming Energy [954.9925860214349, 1096.478196143183)
+     Total Material
+       Flux                                 0.0929252 +/- 0.000350602
+   Incoming Energy [1096.478196143183, 1258.9254117941662)
+     Total Material
+       Flux                                 0.0926575 +/- 0.000343523
+   Incoming Energy [1258.9254117941662, 1445.439770745928)
+     Total Material
+       Flux                                 0.0928995 +/- 0.000333273
+   Incoming Energy [1445.439770745928, 1659.5869074375562)
+     Total Material
+       Flux                                 0.0930527 +/- 0.000378944
+   Incoming Energy [1659.5869074375562, 1905.4607179632444)
+     Total Material
+       Flux                                 0.0936487 +/- 0.000366951
+   Incoming Energy [1905.4607179632444, 2187.761623949552)
+     Total Material
+       Flux                                 0.0934133 +/- 0.000334393
+   Incoming Energy [2187.761623949552, 2511.886431509582)
+     Total Material
+       Flux                                 0.0942834 +/- 0.000360488
+   Incoming Energy [2511.886431509582, 2884.0315031266)
+     Total Material
+       Flux                                 0.0943513 +/- 0.000372971
+   Incoming Energy [2884.0315031266, 3311.311214825908)
+     Total Material
+       Flux                                 0.0943985 +/- 0.000352585
+   Incoming Energy [3311.311214825908, 3801.8939632056126)
+     Total Material
+       Flux                                 0.0941851 +/- 0.000334427
+   Incoming Energy [3801.8939632056126, 4365.158322401666)
+     Total Material
+       Flux                                 0.0951601 +/- 0.000386207
+   Incoming Energy [4365.158322401666, 5011.872336272715)
+     Total Material
+       Flux                                 0.0952415 +/- 0.000357227
+   Incoming Energy [5011.872336272715, 5754.399373371566)
+     Total Material
+       Flux                                 0.0959388 +/- 0.000350728
+   Incoming Energy [5754.399373371566, 6606.9344800759645)
+     Total Material
+       Flux                                 0.0966036 +/- 0.000352369
+   Incoming Energy [6606.9344800759645, 7585.77575029182)
+     Total Material
+       Flux                                 0.0978007 +/- 0.00037168
+   Incoming Energy [7585.77575029182, 8709.635899560797)
+     Total Material
+       Flux                                 0.0978556 +/- 0.00031659
+   Incoming Energy [8709.635899560797, 10000)
+     Total Material
+       Flux                                 0.0974074 +/- 0.000362213
+   Incoming Energy [10000, 11481.53621496884)
+     Total Material
+       Flux                                 0.0994764 +/- 0.000420034
+   Incoming Energy [11481.53621496884, 13182.567385564047)
+     Total Material
+       Flux                                 0.100503 +/- 0.000376489
+   Incoming Energy [13182.567385564047, 15135.612484362071)
+     Total Material
+       Flux                                 0.101916 +/- 0.000417817
+   Incoming Energy [15135.612484362071, 17378.00828749376)
+     Total Material
+       Flux                                 0.102927 +/- 0.000375999
+   Incoming Energy [17378.00828749376, 19952.62314968875)
+     Total Material
+       Flux                                 0.10408 +/- 0.000403195
+   Incoming Energy [19952.62314968875, 22908.6765276777)
+     Total Material
+       Flux                                 0.106509 +/- 0.000446758
+   Incoming Energy [22908.6765276777, 26302.679918953814)
+     Total Material
+       Flux                                 0.10751 +/- 0.0004196
+   Incoming Energy [26302.679918953814, 30199.51720402019)
+     Total Material
+       Flux                                 0.109945 +/- 0.00048278
+   Incoming Energy [30199.51720402019, 34673.68504525309)
+     Total Material
+       Flux                                 0.111883 +/- 0.00040188
+   Incoming Energy [34673.68504525309, 39810.71705534969)
+     Total Material
+       Flux                                 0.114907 +/- 0.000412613
+   Incoming Energy [39810.71705534969, 45708.818961487515)
+     Total Material
+       Flux                                 0.117661 +/- 0.000471579
+   Incoming Energy [45708.818961487515, 52480.746024977125)
+     Total Material
+       Flux                                 0.122289 +/- 0.000463915
+   Incoming Energy [52480.746024977125, 60255.958607435685)
+     Total Material
+       Flux                                 0.126294 +/- 0.000489112
+   Incoming Energy [60255.958607435685, 69183.09709189362)
+     Total Material
+       Flux                                 0.131531 +/- 0.000492929
+   Incoming Energy [69183.09709189362, 79432.82347242821)
+     Total Material
+       Flux                                 0.136326 +/- 0.000464748
+   Incoming Energy [79432.82347242821, 91201.08393559078)
+     Total Material
+       Flux                                 0.14188 +/- 0.000562764
+   Incoming Energy [91201.08393559078, 104712.85480508985)
+     Total Material
+       Flux                                 0.148654 +/- 0.000462252
+   Incoming Energy [104712.85480508985, 120226.4434617413)
+     Total Material
+       Flux                                 0.156654 +/- 0.000612989
+   Incoming Energy [120226.4434617413, 138038.4264602881)
+     Total Material
+       Flux                                 0.164814 +/- 0.000613061
+   Incoming Energy [138038.4264602881, 158489.3192461111)
+     Total Material
+       Flux                                 0.173098 +/- 0.000603925
+   Incoming Energy [158489.3192461111, 181970.08586099825)
+     Total Material
+       Flux                                 0.184287 +/- 0.00068153
+   Incoming Energy [181970.08586099825, 208929.6130854041)
+     Total Material
+       Flux                                 0.196207 +/- 0.000672215
+   Incoming Energy [208929.6130854041, 239883.29190194848)
+     Total Material
+       Flux                                 0.209393 +/- 0.000764727
+   Incoming Energy [239883.29190194848, 275422.87033381633)
+     Total Material
+       Flux                                 0.226026 +/- 0.000791698
+   Incoming Energy [275422.87033381633, 316227.7660168379)
+     Total Material
+       Flux                                 0.24716 +/- 0.000786051
+   Incoming Energy [316227.7660168379, 363078.0547701003)
+     Total Material
+       Flux                                 0.271858 +/- 0.000876898
+   Incoming Energy [363078.0547701003, 416869.38347033464)
+     Total Material
+       Flux                                 0.255748 +/- 0.000974946
+   Incoming Energy [416869.38347033464, 478630.092322638)
+     Total Material
+       Flux                                 0.239696 +/- 0.00081227
+   Incoming Energy [478630.092322638, 549540.8738576248)
+     Total Material
+       Flux                                 0.309746 +/- 0.00118071
+   Incoming Energy [549540.8738576248, 630957.3444801917)
+     Total Material
+       Flux                                 0.341317 +/- 0.00115503
+   Incoming Energy [630957.3444801917, 724435.9600749891)
+     Total Material
+       Flux                                 0.376301 +/- 0.0012927
+   Incoming Energy [724435.9600749891, 831763.7711026708)
+     Total Material
+       Flux                                 0.445315 +/- 0.00145061
+   Incoming Energy [831763.7711026708, 954992.5860214368)
+     Total Material
+       Flux                                 0.418845 +/- 0.0015232
+   Incoming Energy [954992.5860214368, 1096478.196143183)
+     Total Material
+       Flux                                 0.372407 +/- 0.00134102
+   Incoming Energy [1096478.196143183, 1258925.411794166)
+     Total Material
+       Flux                                 0.485434 +/- 0.00169821
+   Incoming Energy [1258925.411794166, 1445439.770745928)
+     Total Material
+       Flux                                 0.524146 +/- 0.00185215
+   Incoming Energy [1445439.770745928, 1659586.9074375562)
+     Total Material
+       Flux                                 0.748375 +/- 0.00244846
+   Incoming Energy [1659586.9074375562, 1905460.7179632443)
+     Total Material
+       Flux                                 0.908442 +/- 0.00251031
+   Incoming Energy [1905460.7179632443, 2187761.623949552)
+     Total Material
+       Flux                                 4.42785 +/- 0.0044239
+   Incoming Energy [2187761.623949552, 2511886.4315095823)
+     Total Material
+       Flux                                 0 +/- 0
+   Incoming Energy [2511886.4315095823, 2884031.5031266)
+     Total Material
+       Flux                                 0 +/- 0
+   Incoming Energy [2884031.5031266, 3311311.2148259077)
+     Total Material
+       Flux                                 0 +/- 0
+   Incoming Energy [3311311.2148259077, 3801893.9632056127)
+     Total Material
+       Flux                                 0 +/- 0
+   Incoming Energy [3801893.9632056127, 4365158.322401647)
+     Total Material
+       Flux                                 0 +/- 0
+   Incoming Energy [4365158.322401647, 5011872.336272715)
+     Total Material
+       Flux                                 0 +/- 0
+   Incoming Energy [5011872.336272715, 5754399.373371567)
+     Total Material
+       Flux                                 0 +/- 0
+   Incoming Energy [5754399.373371567, 6606934.480075965)
+     Total Material
+       Flux                                 0 +/- 0
+   Incoming Energy [6606934.480075965, 7585775.750291821)
+     Total Material
+       Flux                                 0 +/- 0
+   Incoming Energy [7585775.750291821, 8709635.899560796)
+     Total Material
+       Flux                                 0 +/- 0
+   Incoming Energy [8709635.899560796, 10000000)
+     Total Material
+       Flux                                 0 +/- 0
+ ====================>     TALLY 6: REACTION RATES     <====================
+
+ Cell 1
+   Total Material
+     Total Reaction Rate                  150.109 +/- 0.132455
+     Scattering Rate                      149.292 +/- 0.131643
+     Absorption Rate                      0.816415 +/- 0.000814588
+ =================>     TALLY 7: REACTION RATES BINS     <==================
+
+ Cell 1
+   Incoming Energy [1e-05, 1.1481536214968817e-05)
+     Total Material
+       Total Reaction Rate                  4.07442e-05 +/- 8.63541e-06
+       Scattering Rate                      3.95102e-05 +/- 8.37374e-06
+       Absorption Rate                      1.23404e-06 +/- 2.6168e-07
+   Incoming Energy [1.1481536214968817e-05, 1.3182567385564074e-05)
+     Total Material
+       Total Reaction Rate                  2.52816e-05 +/- 6.61872e-06
+       Scattering Rate                      2.45311e-05 +/- 6.42161e-06
+       Absorption Rate                      7.50554e-07 +/- 1.97109e-07
+   Incoming Energy [1.3182567385564074e-05, 1.5135612484362071e-05)
+     Total Material
+       Total Reaction Rate                  5.96131e-05 +/- 1.20868e-05
+       Scattering Rate                      5.78719e-05 +/- 1.17339e-05
+       Absorption Rate                      1.74118e-06 +/- 3.5286e-07
+   Incoming Energy [1.5135612484362071e-05, 1.7378008287493764e-05)
+     Total Material
+       Total Reaction Rate                  9.58033e-05 +/- 1.5119e-05
+       Scattering Rate                      9.30106e-05 +/- 1.46783e-05
+       Absorption Rate                      2.7927e-06 +/- 4.40713e-07
+   Incoming Energy [1.7378008287493764e-05, 1.9952623149688786e-05)
+     Total Material
+       Total Reaction Rate                  0.000121512 +/- 1.31048e-05
+       Scattering Rate                      0.000117982 +/- 1.27244e-05
+       Absorption Rate                      3.52991e-06 +/- 3.80443e-07
+   Incoming Energy [1.9952623149688786e-05, 2.290867652767775e-05)
+     Total Material
+       Total Reaction Rate                  0.000116158 +/- 1.53049e-05
+       Scattering Rate                      0.000112841 +/- 1.48679e-05
+       Absorption Rate                      3.31667e-06 +/- 4.36995e-07
+   Incoming Energy [2.290867652767775e-05, 2.6302679918953814e-05)
+     Total Material
+       Total Reaction Rate                  0.000134359 +/- 1.88415e-05
+       Scattering Rate                      0.000130558 +/- 1.8309e-05
+       Absorption Rate                      3.80081e-06 +/- 5.32569e-07
+   Incoming Energy [2.6302679918953814e-05, 3.0199517204020192e-05)
+     Total Material
+       Total Reaction Rate                  0.000141372 +/- 1.68307e-05
+       Scattering Rate                      0.000137447 +/- 1.63636e-05
+       Absorption Rate                      3.92529e-06 +/- 4.67171e-07
+   Incoming Energy [3.0199517204020192e-05, 3.467368504525317e-05)
+     Total Material
+       Total Reaction Rate                  0.000199342 +/- 2.21431e-05
+       Scattering Rate                      0.000193888 +/- 2.1537e-05
+       Absorption Rate                      5.45426e-06 +/- 6.06122e-07
+   Incoming Energy [3.467368504525317e-05, 3.9810717055349695e-05)
+     Total Material
+       Total Reaction Rate                  0.000277928 +/- 2.98527e-05
+       Scattering Rate                      0.000270443 +/- 2.90472e-05
+       Absorption Rate                      7.48543e-06 +/- 8.05541e-07
+   Incoming Energy [3.9810717055349695e-05, 4.5708818961487516e-05)
+     Total Material
+       Total Reaction Rate                  0.000286364 +/- 2.32793e-05
+       Scattering Rate                      0.000278811 +/- 2.26654e-05
+       Absorption Rate                      7.55351e-06 +/- 6.1388e-07
+   Incoming Energy [4.5708818961487516e-05, 5.248074602497723e-05)
+     Total Material
+       Total Reaction Rate                  0.000380282 +/- 2.5462e-05
+       Scattering Rate                      0.000370391 +/- 2.47995e-05
+       Absorption Rate                      9.89031e-06 +/- 6.62539e-07
+   Incoming Energy [5.248074602497723e-05, 6.0255958607435806e-05)
+     Total Material
+       Total Reaction Rate                  0.000490874 +/- 3.46183e-05
+       Scattering Rate                      0.00047841 +/- 3.37398e-05
+       Absorption Rate                      1.24644e-05 +/- 8.78509e-07
+   Incoming Energy [6.0255958607435806e-05, 6.918309709189363e-05)
+     Total Material
+       Total Reaction Rate                  0.000577629 +/- 3.50211e-05
+       Scattering Rate                      0.000563228 +/- 3.41485e-05
+       Absorption Rate                      1.44013e-05 +/- 8.7266e-07
+   Incoming Energy [6.918309709189363e-05, 7.943282347242822e-05)
+     Total Material
+       Total Reaction Rate                  0.000770487 +/- 4.71305e-05
+       Scattering Rate                      0.000751658 +/- 4.59787e-05
+       Absorption Rate                      1.8829e-05 +/- 1.1518e-06
+   Incoming Energy [7.943282347242822e-05, 9.120108393559096e-05)
+     Total Material
+       Total Reaction Rate                  0.000868538 +/- 4.4541e-05
+       Scattering Rate                      0.000847847 +/- 4.34792e-05
+       Absorption Rate                      2.06914e-05 +/- 1.06181e-06
+   Incoming Energy [9.120108393559096e-05, 0.00010471285480508996)
+     Total Material
+       Total Reaction Rate                  0.00118553 +/- 5.26278e-05
+       Scattering Rate                      0.00115784 +/- 5.13983e-05
+       Absorption Rate                      2.76945e-05 +/- 1.22949e-06
+   Incoming Energy [0.00010471285480508996, 0.00012022644346174131)
+     Total Material
+       Total Reaction Rate                  0.00149043 +/- 6.23529e-05
+       Scattering Rate                      0.00145645 +/- 6.09302e-05
+       Absorption Rate                      3.39797e-05 +/- 1.42269e-06
+   Incoming Energy [0.00012022644346174131, 0.00013803842646028838)
+     Total Material
+       Total Reaction Rate                  0.00202291 +/- 6.58117e-05
+       Scattering Rate                      0.00197794 +/- 6.43495e-05
+       Absorption Rate                      4.49734e-05 +/- 1.46231e-06
+   Incoming Energy [0.00013803842646028838, 0.00015848931924611142)
+     Total Material
+       Total Reaction Rate                  0.00245116 +/- 9.24421e-05
+       Scattering Rate                      0.0023981 +/- 9.04394e-05
+       Absorption Rate                      5.3056e-05 +/- 2.00272e-06
+   Incoming Energy [0.00015848931924611142, 0.00018197008586099826)
+     Total Material
+       Total Reaction Rate                  0.00318926 +/- 0.000112161
+       Scattering Rate                      0.00312208 +/- 0.000109799
+       Absorption Rate                      6.71836e-05 +/- 2.36171e-06
+   Incoming Energy [0.00018197008586099826, 0.00020892961308540387)
+     Total Material
+       Total Reaction Rate                  0.00380805 +/- 0.000106458
+       Scattering Rate                      0.00373006 +/- 0.000104278
+       Absorption Rate                      7.79867e-05 +/- 2.18023e-06
+   Incoming Energy [0.00020892961308540387, 0.000239883291901949)
+     Total Material
+       Total Reaction Rate                  0.00496908 +/- 0.000110071
+       Scattering Rate                      0.00487036 +/- 0.000107882
+       Absorption Rate                      9.8717e-05 +/- 2.18975e-06
+   Incoming Energy [0.000239883291901949, 0.0002754228703338166)
+     Total Material
+       Total Reaction Rate                  0.0061237 +/- 0.000130117
+       Scattering Rate                      0.00600551 +/- 0.000127604
+       Absorption Rate                      0.000118193 +/- 2.51278e-06
+   Incoming Energy [0.0002754228703338166, 0.00031622776601683794)
+     Total Material
+       Total Reaction Rate                  0.00807935 +/- 0.000140608
+       Scattering Rate                      0.00792828 +/- 0.000137977
+       Absorption Rate                      0.000151075 +/- 2.63178e-06
+   Incoming Energy [0.00031622776601683794, 0.0003630780547701014)
+     Total Material
+       Total Reaction Rate                  0.0101421 +/- 0.000154102
+       Scattering Rate                      0.00995852 +/- 0.000151313
+       Absorption Rate                      0.000183626 +/- 2.78938e-06
+   Incoming Energy [0.0003630780547701014, 0.0004168693834703355)
+     Total Material
+       Total Reaction Rate                  0.0129698 +/- 0.000194334
+       Scattering Rate                      0.0127427 +/- 0.000190933
+       Absorption Rate                      0.000227107 +/- 3.40135e-06
+   Incoming Energy [0.0004168693834703355, 0.00047863009232263805)
+     Total Material
+       Total Reaction Rate                  0.0160526 +/- 0.000194847
+       Scattering Rate                      0.0157809 +/- 0.000191546
+       Absorption Rate                      0.000271726 +/- 3.30054e-06
+   Incoming Energy [0.00047863009232263805, 0.0005495408738576248)
+     Total Material
+       Total Reaction Rate                  0.0206983 +/- 0.000209516
+       Scattering Rate                      0.0203598 +/- 0.00020609
+       Absorption Rate                      0.000338514 +/- 3.42658e-06
+   Incoming Energy [0.0005495408738576248, 0.000630957344480193)
+     Total Material
+       Total Reaction Rate                  0.0264776 +/- 0.000257341
+       Scattering Rate                      0.0260597 +/- 0.000253282
+       Absorption Rate                      0.000417916 +/- 4.05866e-06
+   Incoming Energy [0.000630957344480193, 0.0007244359600749898)
+     Total Material
+       Total Reaction Rate                  0.033957 +/- 0.000283596
+       Scattering Rate                      0.0334401 +/- 0.000279276
+       Absorption Rate                      0.000516907 +/- 4.32058e-06
+   Incoming Energy [0.0007244359600749898, 0.0008317637711026709)
+     Total Material
+       Total Reaction Rate                  0.0422768 +/- 0.000346155
+       Scattering Rate                      0.0416558 +/- 0.000341078
+       Absorption Rate                      0.000620991 +/- 5.07702e-06
+   Incoming Energy [0.0008317637711026709, 0.0009549925860214359)
+     Total Material
+       Total Reaction Rate                  0.0540139 +/- 0.000353675
+       Scattering Rate                      0.0532492 +/- 0.000348664
+       Absorption Rate                      0.000764658 +/- 5.01075e-06
+   Incoming Energy [0.0009549925860214359, 0.0010964781961431851)
+     Total Material
+       Total Reaction Rate                  0.0692334 +/- 0.000456495
+       Scattering Rate                      0.0682891 +/- 0.000450263
+       Absorption Rate                      0.000944309 +/- 6.23229e-06
+   Incoming Energy [0.0010964781961431851, 0.0012589254117941675)
+     Total Material
+       Total Reaction Rate                  0.087391 +/- 0.000538867
+       Scattering Rate                      0.0862432 +/- 0.000531795
+       Absorption Rate                      0.0011478 +/- 7.07183e-06
+   Incoming Energy [0.0012589254117941675, 0.001445439770745928)
+     Total Material
+       Total Reaction Rate                  0.112047 +/- 0.000532668
+       Scattering Rate                      0.11063 +/- 0.000525929
+       Absorption Rate                      0.00141666 +/- 6.73879e-06
+   Incoming Energy [0.001445439770745928, 0.0016595869074375598)
+     Total Material
+       Total Reaction Rate                  0.140935 +/- 0.000575138
+       Scattering Rate                      0.139219 +/- 0.000568142
+       Absorption Rate                      0.00171636 +/- 6.99654e-06
+   Incoming Energy [0.0016595869074375598, 0.0019054607179632462)
+     Total Material
+       Total Reaction Rate                  0.177881 +/- 0.00070687
+       Scattering Rate                      0.175796 +/- 0.000698578
+       Absorption Rate                      0.0020854 +/- 8.29336e-06
+   Incoming Energy [0.0019054607179632462, 0.002187761623949552)
+     Total Material
+       Total Reaction Rate                  0.225333 +/- 0.000859347
+       Scattering Rate                      0.222789 +/- 0.000849637
+       Absorption Rate                      0.00254359 +/- 9.71039e-06
+   Incoming Energy [0.002187761623949552, 0.0025118864315095794)
+     Total Material
+       Total Reaction Rate                  0.285652 +/- 0.000947414
+       Scattering Rate                      0.282549 +/- 0.000937103
+       Absorption Rate                      0.00310344 +/- 1.0311e-05
+   Incoming Energy [0.0025118864315095794, 0.0028840315031266055)
+     Total Material
+       Total Reaction Rate                  0.361601 +/- 0.00112974
+       Scattering Rate                      0.35782 +/- 0.00111794
+       Absorption Rate                      0.00378108 +/- 1.18011e-05
+   Incoming Energy [0.0028840315031266055, 0.003311311214825911)
+     Total Material
+       Total Reaction Rate                  0.452617 +/- 0.00119653
+       Scattering Rate                      0.448062 +/- 0.0011845
+       Absorption Rate                      0.004555 +/- 1.20256e-05
+   Incoming Energy [0.003311311214825911, 0.0038018939632056127)
+     Total Material
+       Total Reaction Rate                  0.569449 +/- 0.0014095
+       Scattering Rate                      0.563933 +/- 0.00139586
+       Absorption Rate                      0.00551653 +/- 1.36446e-05
+   Incoming Energy [0.0038018939632056127, 0.004365158322401657)
+     Total Material
+       Total Reaction Rate                  0.710833 +/- 0.00161683
+       Scattering Rate                      0.704203 +/- 0.00160173
+       Absorption Rate                      0.00663032 +/- 1.51021e-05
+   Incoming Energy [0.004365158322401657, 0.005011872336272719)
+     Total Material
+       Total Reaction Rate                  0.888923 +/- 0.00194838
+       Scattering Rate                      0.880939 +/- 0.00193088
+       Absorption Rate                      0.00798348 +/- 1.75023e-05
+   Incoming Energy [0.005011872336272719, 0.005754399373371567)
+     Total Material
+       Total Reaction Rate                  1.10992 +/- 0.00207716
+       Scattering Rate                      1.10033 +/- 0.0020592
+       Absorption Rate                      0.00959771 +/- 1.79584e-05
+   Incoming Energy [0.005754399373371567, 0.006606934480075957)
+     Total Material
+       Total Reaction Rate                  1.37465 +/- 0.00247914
+       Scattering Rate                      1.3632 +/- 0.00245849
+       Absorption Rate                      0.0114494 +/- 2.06513e-05
+   Incoming Energy [0.006606934480075957, 0.007585775750291836)
+     Total Material
+       Total Reaction Rate                  1.69032 +/- 0.00292097
+       Scattering Rate                      1.67675 +/- 0.00289752
+       Absorption Rate                      0.0135703 +/- 2.34482e-05
+   Incoming Energy [0.007585775750291836, 0.008709635899560805)
+     Total Material
+       Total Reaction Rate                  2.06901 +/- 0.00314257
+       Scattering Rate                      2.05299 +/- 0.00311828
+       Absorption Rate                      0.0160244 +/- 2.429e-05
+   Incoming Energy [0.008709635899560805, 0.01)
+     Total Material
+       Total Reaction Rate                  2.51608 +/- 0.00361042
+       Scattering Rate                      2.49725 +/- 0.00358342
+       Absorption Rate                      0.0188223 +/- 2.69974e-05
+   Incoming Energy [0.01, 0.01148153621496883)
+     Total Material
+       Total Reaction Rate                  3.03955 +/- 0.00388791
+       Scattering Rate                      3.01755 +/- 0.00385977
+       Absorption Rate                      0.0219973 +/- 2.81368e-05
+   Incoming Energy [0.01148153621496883, 0.013182567385564075)
+     Total Material
+       Total Reaction Rate                  3.62886 +/- 0.00541856
+       Scattering Rate                      3.60341 +/- 0.00538056
+       Absorption Rate                      0.0254485 +/- 3.79972e-05
+   Incoming Energy [0.013182567385564075, 0.015135612484362071)
+     Total Material
+       Total Reaction Rate                  4.28081 +/- 0.00524829
+       Scattering Rate                      4.25165 +/- 0.00521255
+       Absorption Rate                      0.029152 +/- 3.57371e-05
+   Incoming Energy [0.015135612484362071, 0.017378008287493744)
+     Total Material
+       Total Reaction Rate                  4.9928 +/- 0.00679469
+       Scattering Rate                      4.95972 +/- 0.00674973
+       Absorption Rate                      0.0330814 +/- 4.49688e-05
+   Incoming Energy [0.017378008287493744, 0.01995262314968879)
+     Total Material
+       Total Reaction Rate                  5.73382 +/- 0.00774042
+       Scattering Rate                      5.69677 +/- 0.00769042
+       Absorption Rate                      0.0370531 +/- 4.99934e-05
+   Incoming Energy [0.01995262314968879, 0.022908676527677724)
+     Total Material
+       Total Reaction Rate                  6.48626 +/- 0.00808511
+       Scattering Rate                      6.44528 +/- 0.00803399
+       Absorption Rate                      0.0409781 +/- 5.1113e-05
+   Incoming Energy [0.022908676527677724, 0.026302679918953815)
+     Total Material
+       Total Reaction Rate                  7.22325 +/- 0.008415
+       Scattering Rate                      7.17855 +/- 0.00836291
+       Absorption Rate                      0.0446955 +/- 5.20905e-05
+   Incoming Energy [0.026302679918953815, 0.03019951720402016)
+     Total Material
+       Total Reaction Rate                  7.8486 +/- 0.0093884
+       Scattering Rate                      7.80093 +/- 0.00933137
+       Absorption Rate                      0.047667 +/- 5.70284e-05
+   Incoming Energy [0.03019951720402016, 0.034673685045253165)
+     Total Material
+       Total Reaction Rate                  8.36994 +/- 0.00967563
+       Scattering Rate                      8.31996 +/- 0.00961786
+       Absorption Rate                      0.0499778 +/- 5.77697e-05
+   Incoming Energy [0.034673685045253165, 0.03981071705534969)
+     Total Material
+       Total Reaction Rate                  8.69155 +/- 0.010375
+       Scattering Rate                      8.64046 +/- 0.010314
+       Absorption Rate                      0.0510909 +/- 6.10022e-05
+   Incoming Energy [0.03981071705534969, 0.04570881896148747)
+     Total Material
+       Total Reaction Rate                  8.78908 +/- 0.010018
+       Scattering Rate                      8.73821 +/- 0.00995999
+       Absorption Rate                      0.0508699 +/- 5.80019e-05
+   Incoming Energy [0.04570881896148747, 0.05248074602497723)
+     Total Material
+       Total Reaction Rate                  8.59919 +/- 0.0101135
+       Scattering Rate                      8.55025 +/- 0.0100559
+       Absorption Rate                      0.0489405 +/- 5.75762e-05
+   Incoming Energy [0.05248074602497723, 0.060255958607435746)
+     Total Material
+       Total Reaction Rate                  8.15604 +/- 0.0092521
+       Scattering Rate                      8.11059 +/- 0.00920053
+       Absorption Rate                      0.0454443 +/- 5.15773e-05
+   Incoming Energy [0.060255958607435746, 0.06918309709189363)
+     Total Material
+       Total Reaction Rate                  7.47674 +/- 0.00826937
+       Scattering Rate                      7.43617 +/- 0.00822448
+       Absorption Rate                      0.040572 +/- 4.48955e-05
+   Incoming Energy [0.06918309709189363, 0.07943282347242814)
+     Total Material
+       Total Reaction Rate                  6.59602 +/- 0.00807342
+       Scattering Rate                      6.56139 +/- 0.00803104
+       Absorption Rate                      0.034633 +/- 4.23796e-05
+   Incoming Energy [0.07943282347242814, 0.09120108393559097)
+     Total Material
+       Total Reaction Rate                  5.53092 +/- 0.00613282
+       Scattering Rate                      5.50294 +/- 0.00610177
+       Absorption Rate                      0.0279791 +/- 3.10503e-05
+   Incoming Energy [0.09120108393559097, 0.10471285480508985)
+     Total Material
+       Total Reaction Rate                  4.38055 +/- 0.00526251
+       Scattering Rate                      4.35922 +/- 0.00523691
+       Absorption Rate                      0.0213239 +/- 2.56005e-05
+   Incoming Energy [0.10471285480508985, 0.12022644346174131)
+     Total Material
+       Total Reaction Rate                  3.26264 +/- 0.00454093
+       Scattering Rate                      3.24735 +/- 0.00451964
+       Absorption Rate                      0.0152908 +/- 2.12872e-05
+   Incoming Energy [0.12022644346174131, 0.13803842646028838)
+     Total Material
+       Total Reaction Rate                  2.26647 +/- 0.00320486
+       Scattering Rate                      2.25623 +/- 0.00319037
+       Absorption Rate                      0.0102388 +/- 1.44828e-05
+   Incoming Energy [0.13803842646028838, 0.15848931924611143)
+     Total Material
+       Total Reaction Rate                  1.48146 +/- 0.00242589
+       Scattering Rate                      1.47501 +/- 0.00241531
+       Absorption Rate                      0.00645466 +/- 1.05747e-05
+   Incoming Energy [0.15848931924611143, 0.18197008586099825)
+     Total Material
+       Total Reaction Rate                  0.917804 +/- 0.00191662
+       Scattering Rate                      0.913947 +/- 0.00190857
+       Absorption Rate                      0.00385661 +/- 8.05666e-06
+   Incoming Energy [0.18197008586099825, 0.2089296130854041)
+     Total Material
+       Total Reaction Rate                  0.566279 +/- 0.0012258
+       Scattering Rate                      0.563986 +/- 0.00122084
+       Absorption Rate                      0.00229228 +/- 4.96112e-06
+   Incoming Energy [0.2089296130854041, 0.239883291901949)
+     Total Material
+       Total Reaction Rate                  0.367134 +/- 0.000892186
+       Scattering Rate                      0.365707 +/- 0.000888728
+       Absorption Rate                      0.0014268 +/- 3.45775e-06
+   Incoming Energy [0.239883291901949, 0.27542287033381635)
+     Total Material
+       Total Reaction Rate                  0.26907 +/- 0.000774521
+       Scattering Rate                      0.268067 +/- 0.000771638
+       Absorption Rate                      0.00100313 +/- 2.88284e-06
+   Incoming Energy [0.27542287033381635, 0.31622776601683794)
+     Total Material
+       Total Reaction Rate                  0.225344 +/- 0.000742228
+       Scattering Rate                      0.224538 +/- 0.000739571
+       Absorption Rate                      0.000805918 +/- 2.65671e-06
+   Incoming Energy [0.31622776601683794, 0.363078054770101)
+     Total Material
+       Total Reaction Rate                  0.205151 +/- 0.000695244
+       Scattering Rate                      0.204447 +/- 0.000692858
+       Absorption Rate                      0.000703985 +/- 2.38598e-06
+   Incoming Energy [0.363078054770101, 0.41686938347033553)
+     Total Material
+       Total Reaction Rate                  0.191944 +/- 0.000716721
+       Scattering Rate                      0.191312 +/- 0.000714359
+       Absorption Rate                      0.000632204 +/- 2.36186e-06
+   Incoming Energy [0.41686938347033553, 0.47863009232263803)
+     Total Material
+       Total Reaction Rate                  0.184528 +/- 0.000606664
+       Scattering Rate                      0.183946 +/- 0.000604745
+       Absorption Rate                      0.000581895 +/- 1.92003e-06
+   Incoming Energy [0.47863009232263803, 0.5495408738576248)
+     Total Material
+       Total Reaction Rate                  0.177954 +/- 0.000579452
+       Scattering Rate                      0.177419 +/- 0.00057771
+       Absorption Rate                      0.00053454 +/- 1.74248e-06
+   Incoming Energy [0.5495408738576248, 0.630957344480193)
+     Total Material
+       Total Reaction Rate                  0.171391 +/- 0.000674586
+       Scattering Rate                      0.170904 +/- 0.00067267
+       Absorption Rate                      0.000487562 +/- 1.91626e-06
+   Incoming Energy [0.630957344480193, 0.7244359600749891)
+     Total Material
+       Total Reaction Rate                  0.165725 +/- 0.000665818
+       Scattering Rate                      0.16528 +/- 0.000664032
+       Absorption Rate                      0.000444874 +/- 1.78628e-06
+   Incoming Energy [0.7244359600749891, 0.8317637711026709)
+     Total Material
+       Total Reaction Rate                  0.161136 +/- 0.000603767
+       Scattering Rate                      0.160728 +/- 0.000602246
+       Absorption Rate                      0.000407103 +/- 1.5206e-06
+   Incoming Energy [0.8317637711026709, 0.9549925860214349)
+     Total Material
+       Total Reaction Rate                  0.157261 +/- 0.00055113
+       Scattering Rate                      0.156888 +/- 0.000549823
+       Absorption Rate                      0.000373708 +/- 1.30786e-06
+   Incoming Energy [0.9549925860214349, 1.096478196143185)
+     Total Material
+       Total Reaction Rate                  0.153761 +/- 0.000639439
+       Scattering Rate                      0.153417 +/- 0.000638008
+       Absorption Rate                      0.00034356 +/- 1.4318e-06
+   Incoming Energy [1.096478196143185, 1.2589254117941662)
+     Total Material
+       Total Reaction Rate                  0.151631 +/- 0.000588166
+       Scattering Rate                      0.151313 +/- 0.000586929
+       Absorption Rate                      0.000318249 +/- 1.23789e-06
+   Incoming Energy [1.2589254117941662, 1.4454397707459279)
+     Total Material
+       Total Reaction Rate                  0.150534 +/- 0.000543621
+       Scattering Rate                      0.150237 +/- 0.00054255
+       Absorption Rate                      0.000296514 +/- 1.07117e-06
+   Incoming Energy [1.4454397707459279, 1.6595869074375598)
+     Total Material
+       Total Reaction Rate                  0.147701 +/- 0.000460686
+       Scattering Rate                      0.147428 +/- 0.000459838
+       Absorption Rate                      0.000272703 +/- 8.48871e-07
+   Incoming Energy [1.6595869074375598, 1.9054607179632443)
+     Total Material
+       Total Reaction Rate                  0.146039 +/- 0.00054194
+       Scattering Rate                      0.145787 +/- 0.000541002
+       Absorption Rate                      0.000252603 +/- 9.37831e-07
+   Incoming Energy [1.9054607179632443, 2.1877616239495516)
+     Total Material
+       Total Reaction Rate                  0.144934 +/- 0.000578191
+       Scattering Rate                      0.144699 +/- 0.000577253
+       Absorption Rate                      0.000234872 +/- 9.38159e-07
+   Incoming Energy [2.1877616239495516, 2.511886431509577)
+     Total Material
+       Total Reaction Rate                  0.142445 +/- 0.000567317
+       Scattering Rate                      0.142229 +/- 0.000566455
+       Absorption Rate                      0.000216045 +/- 8.61515e-07
+   Incoming Energy [2.511886431509577, 2.8840315031266055)
+     Total Material
+       Total Reaction Rate                  0.141741 +/- 0.00052005
+       Scattering Rate                      0.14154 +/- 0.000519312
+       Absorption Rate                      0.000201153 +/- 7.38404e-07
+   Incoming Energy [2.8840315031266055, 3.3113112148259076)
+     Total Material
+       Total Reaction Rate                  0.140854 +/- 0.000529397
+       Scattering Rate                      0.140667 +/- 0.000528693
+       Absorption Rate                      0.000186953 +/- 7.04174e-07
+   Incoming Energy [3.3113112148259076, 3.801893963205613)
+     Total Material
+       Total Reaction Rate                  0.141377 +/- 0.000523975
+       Scattering Rate                      0.141202 +/- 0.000523325
+       Absorption Rate                      0.000175514 +/- 6.49727e-07
+   Incoming Energy [3.801893963205613, 4.365158322401657)
+     Total Material
+       Total Reaction Rate                  0.140076 +/- 0.000576668
+       Scattering Rate                      0.139913 +/- 0.000575997
+       Absorption Rate                      0.000162568 +/- 6.71574e-07
+   Incoming Energy [4.365158322401657, 5.011872336272725)
+     Total Material
+       Total Reaction Rate                  0.138566 +/- 0.000445385
+       Scattering Rate                      0.138416 +/- 0.000444902
+       Absorption Rate                      0.000150274 +/- 4.82869e-07
+   Incoming Energy [5.011872336272725, 5.754399373371567)
+     Total Material
+       Total Reaction Rate                  0.137678 +/- 0.000570439
+       Scattering Rate                      0.137538 +/- 0.000569862
+       Absorption Rate                      0.000139505 +/- 5.77618e-07
+   Incoming Energy [5.754399373371567, 6.606934480075951)
+     Total Material
+       Total Reaction Rate                  0.137343 +/- 0.000567389
+       Scattering Rate                      0.137213 +/- 0.000566852
+       Absorption Rate                      0.000130053 +/- 5.37105e-07
+   Incoming Energy [6.606934480075951, 7.585775750291836)
+     Total Material
+       Total Reaction Rate                  0.137878 +/- 0.000640642
+       Scattering Rate                      0.137756 +/- 0.000640077
+       Absorption Rate                      0.000121963 +/- 5.65712e-07
+   Incoming Energy [7.585775750291836, 8.709635899560796)
+     Total Material
+       Total Reaction Rate                  0.13747 +/- 0.000512007
+       Scattering Rate                      0.137356 +/- 0.000511582
+       Absorption Rate                      0.000113581 +/- 4.24288e-07
+   Incoming Energy [8.709635899560796, 10)
+     Total Material
+       Total Reaction Rate                  0.137304 +/- 0.000515749
+       Scattering Rate                      0.137198 +/- 0.00051535
+       Absorption Rate                      0.000105961 +/- 3.98675e-07
+   Incoming Energy [10, 11.481536214968818)
+     Total Material
+       Total Reaction Rate                  0.135806 +/- 0.00046376
+       Scattering Rate                      0.135708 +/- 0.000463423
+       Absorption Rate                      9.81862e-05 +/- 3.36737e-07
+   Incoming Energy [11.481536214968818, 13.182567385564074)
+     Total Material
+       Total Reaction Rate                  0.1372 +/- 0.000507284
+       Scattering Rate                      0.137108 +/- 0.000506942
+       Absorption Rate                      9.25858e-05 +/- 3.42322e-07
+   Incoming Energy [13.182567385564074, 15.135612484362072)
+     Total Material
+       Total Reaction Rate                  0.136278 +/- 0.000525163
+       Scattering Rate                      0.136193 +/- 0.000524832
+       Absorption Rate                      8.58476e-05 +/- 3.3078e-07
+   Incoming Energy [15.135612484362072, 17.378008287493763)
+     Total Material
+       Total Reaction Rate                  0.136021 +/- 0.0004967
+       Scattering Rate                      0.135941 +/- 0.000496407
+       Absorption Rate                      7.99713e-05 +/- 2.93253e-07
+   Incoming Energy [17.378008287493763, 19.952623149688787)
+     Total Material
+       Total Reaction Rate                  0.135917 +/- 0.000534489
+       Scattering Rate                      0.135843 +/- 0.000534196
+       Absorption Rate                      7.45921e-05 +/- 2.92984e-07
+   Incoming Energy [19.952623149688787, 22.908676527677702)
+     Total Material
+       Total Reaction Rate                  0.135729 +/- 0.000545366
+       Scattering Rate                      0.135659 +/- 0.000545086
+       Absorption Rate                      6.95271e-05 +/- 2.79862e-07
+   Incoming Energy [22.908676527677702, 26.302679918953814)
+     Total Material
+       Total Reaction Rate                  0.135628 +/- 0.000559717
+       Scattering Rate                      0.135563 +/- 0.00055945
+       Absorption Rate                      6.4843e-05 +/- 2.6695e-07
+   Incoming Energy [26.302679918953814, 30.19951720402013)
+     Total Material
+       Total Reaction Rate                  0.136073 +/- 0.00053063
+       Scattering Rate                      0.136013 +/- 0.000530394
+       Absorption Rate                      6.07238e-05 +/- 2.36439e-07
+   Incoming Energy [30.19951720402013, 34.673685045253166)
+     Total Material
+       Total Reaction Rate                  0.136329 +/- 0.000561168
+       Scattering Rate                      0.136272 +/- 0.000560934
+       Absorption Rate                      5.67752e-05 +/- 2.33868e-07
+   Incoming Energy [34.673685045253166, 39.81071705534969)
+     Total Material
+       Total Reaction Rate                  0.136417 +/- 0.000489029
+       Scattering Rate                      0.136364 +/- 0.000488838
+       Absorption Rate                      5.30415e-05 +/- 1.90129e-07
+   Incoming Energy [39.81071705534969, 45.708818961487516)
+     Total Material
+       Total Reaction Rate                  0.136462 +/- 0.00050133
+       Scattering Rate                      0.136412 +/- 0.000501148
+       Absorption Rate                      4.95142e-05 +/- 1.82234e-07
+   Incoming Energy [45.708818961487516, 52.48074602497723)
+     Total Material
+       Total Reaction Rate                  0.136971 +/- 0.000558295
+       Scattering Rate                      0.136925 +/- 0.000558105
+       Absorption Rate                      4.63723e-05 +/- 1.89732e-07
+   Incoming Energy [52.48074602497723, 60.25595860743569)
+     Total Material
+       Total Reaction Rate                  0.137698 +/- 0.000475418
+       Scattering Rate                      0.137654 +/- 0.000475267
+       Absorption Rate                      4.35124e-05 +/- 1.507e-07
+   Incoming Energy [60.25595860743569, 69.18309709189363)
+     Total Material
+       Total Reaction Rate                  0.1364 +/- 0.00053307
+       Scattering Rate                      0.13636 +/- 0.000532912
+       Absorption Rate                      4.02297e-05 +/- 1.57904e-07
+   Incoming Energy [69.18309709189363, 79.43282347242805)
+     Total Material
+       Total Reaction Rate                  0.136616 +/- 0.000509724
+       Scattering Rate                      0.136579 +/- 0.000509584
+       Absorption Rate                      3.7606e-05 +/- 1.40444e-07
+   Incoming Energy [79.43282347242805, 91.20108393559097)
+     Total Material
+       Total Reaction Rate                  0.136817 +/- 0.000476526
+       Scattering Rate                      0.136782 +/- 0.000476404
+       Absorption Rate                      3.51451e-05 +/- 1.2216e-07
+   Incoming Energy [91.20108393559097, 104.71285480508985)
+     Total Material
+       Total Reaction Rate                  0.137332 +/- 0.00047034
+       Scattering Rate                      0.137299 +/- 0.000470227
+       Absorption Rate                      3.29275e-05 +/- 1.13132e-07
+   Incoming Energy [104.71285480508985, 120.22644346174131)
+     Total Material
+       Total Reaction Rate                  0.137024 +/- 0.000465859
+       Scattering Rate                      0.136993 +/- 0.000465755
+       Absorption Rate                      3.06586e-05 +/- 1.04257e-07
+   Incoming Energy [120.22644346174131, 138.03842646028838)
+     Total Material
+       Total Reaction Rate                  0.136321 +/- 0.000520564
+       Scattering Rate                      0.136292 +/- 0.000520456
+       Absorption Rate                      2.84727e-05 +/- 1.08655e-07
+   Incoming Energy [138.03842646028838, 158.48931924611108)
+     Total Material
+       Total Reaction Rate                  0.13642 +/- 0.000512177
+       Scattering Rate                      0.136394 +/- 0.000512077
+       Absorption Rate                      2.65898e-05 +/- 9.99637e-08
+   Incoming Energy [158.48931924611108, 181.97008586099827)
+     Total Material
+       Total Reaction Rate                  0.136414 +/- 0.000538611
+       Scattering Rate                      0.136389 +/- 0.000538514
+       Absorption Rate                      2.48149e-05 +/- 9.78256e-08
+   Incoming Energy [181.97008586099827, 208.92961308540364)
+     Total Material
+       Total Reaction Rate                  0.137951 +/- 0.000490358
+       Scattering Rate                      0.137928 +/- 0.000490275
+       Absorption Rate                      2.34174e-05 +/- 8.33777e-08
+   Incoming Energy [208.92961308540364, 239.88329190194898)
+     Total Material
+       Total Reaction Rate                  0.137111 +/- 0.00052911
+       Scattering Rate                      0.137089 +/- 0.000529026
+       Absorption Rate                      2.17221e-05 +/- 8.39202e-08
+   Incoming Energy [239.88329190194898, 275.4228703338163)
+     Total Material
+       Total Reaction Rate                  0.137591 +/- 0.000519494
+       Scattering Rate                      0.13757 +/- 0.000519417
+       Absorption Rate                      2.03421e-05 +/- 7.67312e-08
+   Incoming Energy [275.4228703338163, 316.22776601683796)
+     Total Material
+       Total Reaction Rate                  0.137431 +/- 0.000599136
+       Scattering Rate                      0.137412 +/- 0.000599053
+       Absorption Rate                      1.89601e-05 +/- 8.28518e-08
+   Incoming Energy [316.22776601683796, 363.078054770101)
+     Total Material
+       Total Reaction Rate                  0.137102 +/- 0.000519776
+       Scattering Rate                      0.137085 +/- 0.000519709
+       Absorption Rate                      1.76551e-05 +/- 6.69747e-08
+   Incoming Energy [363.078054770101, 416.8693834703355)
+     Total Material
+       Total Reaction Rate                  0.137483 +/- 0.000537172
+       Scattering Rate                      0.137467 +/- 0.000537108
+       Absorption Rate                      1.65245e-05 +/- 6.43677e-08
+   Incoming Energy [416.8693834703355, 478.630092322638)
+     Total Material
+       Total Reaction Rate                  0.137395 +/- 0.000493748
+       Scattering Rate                      0.13738 +/- 0.000493692
+       Absorption Rate                      1.54122e-05 +/- 5.53244e-08
+   Incoming Energy [478.630092322638, 549.5408738576238)
+     Total Material
+       Total Reaction Rate                  0.137501 +/- 0.000553582
+       Scattering Rate                      0.137486 +/- 0.000553524
+       Absorption Rate                      1.43927e-05 +/- 5.78498e-08
+   Incoming Energy [549.5408738576238, 630.957344480193)
+     Total Material
+       Total Reaction Rate                  0.138392 +/- 0.000511949
+       Scattering Rate                      0.138378 +/- 0.000511899
+       Absorption Rate                      1.35182e-05 +/- 5.00162e-08
+   Incoming Energy [630.957344480193, 724.4359600749891)
+     Total Material
+       Total Reaction Rate                  0.13741 +/- 0.000492216
+       Scattering Rate                      0.137397 +/- 0.000492171
+       Absorption Rate                      1.25291e-05 +/- 4.46955e-08
+   Incoming Energy [724.4359600749891, 831.7637711026708)
+     Total Material
+       Total Reaction Rate                  0.137902 +/- 0.000513976
+       Scattering Rate                      0.137891 +/- 0.000513932
+       Absorption Rate                      1.17329e-05 +/- 4.39095e-08
+   Incoming Energy [831.7637711026708, 954.9925860214349)
+     Total Material
+       Total Reaction Rate                  0.138169 +/- 0.000532115
+       Scattering Rate                      0.138158 +/- 0.000532073
+       Absorption Rate                      1.09707e-05 +/- 4.22267e-08
+   Incoming Energy [954.9925860214349, 1096.478196143183)
+     Total Material
+       Total Reaction Rate                  0.137937 +/- 0.000520416
+       Scattering Rate                      0.137927 +/- 0.000520378
+       Absorption Rate                      1.02243e-05 +/- 3.8496e-08
+   Incoming Energy [1096.478196143183, 1258.9254117941662)
+     Total Material
+       Total Reaction Rate                  0.137414 +/- 0.00050945
+       Scattering Rate                      0.137405 +/- 0.000509415
+       Absorption Rate                      9.50226e-06 +/- 3.52113e-08
+   Incoming Energy [1258.9254117941662, 1445.439770745928)
+     Total Material
+       Total Reaction Rate                  0.137629 +/- 0.000493718
+       Scattering Rate                      0.13762 +/- 0.000493686
+       Absorption Rate                      8.88528e-06 +/- 3.18e-08
+   Incoming Energy [1445.439770745928, 1659.5869074375562)
+     Total Material
+       Total Reaction Rate                  0.13769 +/- 0.000560711
+       Scattering Rate                      0.137681 +/- 0.000560677
+       Absorption Rate                      8.29478e-06 +/- 3.37513e-08
+   Incoming Energy [1659.5869074375562, 1905.4607179632444)
+     Total Material
+       Total Reaction Rate                  0.13838 +/- 0.00054225
+       Scattering Rate                      0.138372 +/- 0.000542219
+       Absorption Rate                      7.78118e-06 +/- 3.05644e-08
+   Incoming Energy [1905.4607179632444, 2187.761623949552)
+     Total Material
+       Total Reaction Rate                  0.137813 +/- 0.000493363
+       Scattering Rate                      0.137806 +/- 0.000493337
+       Absorption Rate                      7.23326e-06 +/- 2.59682e-08
+   Incoming Energy [2187.761623949552, 2511.886431509582)
+     Total Material
+       Total Reaction Rate                  0.138847 +/- 0.000530845
+       Scattering Rate                      0.13884 +/- 0.000530819
+       Absorption Rate                      6.80158e-06 +/- 2.59577e-08
+   Incoming Energy [2511.886431509582, 2884.0315031266)
+     Total Material
+       Total Reaction Rate                  0.138659 +/- 0.000548131
+       Scattering Rate                      0.138652 +/- 0.000548106
+       Absorption Rate                      6.34116e-06 +/- 2.50887e-08
+   Incoming Energy [2884.0315031266, 3311.311214825908)
+     Total Material
+       Total Reaction Rate                  0.1384 +/- 0.000516944
+       Scattering Rate                      0.138394 +/- 0.000516922
+       Absorption Rate                      5.90815e-06 +/- 2.20875e-08
+   Incoming Energy [3311.311214825908, 3801.8939632056126)
+     Total Material
+       Total Reaction Rate                  0.137715 +/- 0.000488968
+       Scattering Rate                      0.13771 +/- 0.000488949
+       Absorption Rate                      5.48766e-06 +/- 1.94673e-08
+   Incoming Energy [3801.8939632056126, 4365.158322401666)
+     Total Material
+       Total Reaction Rate                  0.138709 +/- 0.000562996
+       Scattering Rate                      0.138704 +/- 0.000562975
+       Absorption Rate                      5.15869e-06 +/- 2.098e-08
+   Incoming Energy [4365.158322401666, 5011.872336272715)
+     Total Material
+       Total Reaction Rate                  0.138338 +/- 0.000518715
+       Scattering Rate                      0.138333 +/- 0.000518697
+       Absorption Rate                      4.80243e-06 +/- 1.79129e-08
+   Incoming Energy [5011.872336272715, 5754.399373371566)
+     Total Material
+       Total Reaction Rate                  0.13879 +/- 0.000507274
+       Scattering Rate                      0.138785 +/- 0.000507258
+       Absorption Rate                      4.49785e-06 +/- 1.63878e-08
+   Incoming Energy [5754.399373371566, 6606.9344800759645)
+     Total Material
+       Total Reaction Rate                  0.139109 +/- 0.000507386
+       Scattering Rate                      0.139105 +/- 0.00050737
+       Absorption Rate                      4.20863e-06 +/- 1.53429e-08
+   Incoming Energy [6606.9344800759645, 7585.77575029182)
+     Total Material
+       Total Reaction Rate                  0.140096 +/- 0.000532374
+       Scattering Rate                      0.140092 +/- 0.000532359
+       Absorption Rate                      3.95764e-06 +/- 1.50259e-08
+   Incoming Energy [7585.77575029182, 8709.635899560797)
+     Total Material
+       Total Reaction Rate                  0.139339 +/- 0.000450886
+       Scattering Rate                      0.139335 +/- 0.000450874
+       Absorption Rate                      3.67573e-06 +/- 1.19208e-08
+   Incoming Energy [8709.635899560797, 10000)
+     Total Material
+       Total Reaction Rate                  0.137761 +/- 0.000512151
+       Scattering Rate                      0.137757 +/- 0.000512138
+       Absorption Rate                      3.39383e-06 +/- 1.25911e-08
+   Incoming Energy [10000, 11481.53621496884)
+     Total Material
+       Total Reaction Rate                  0.139612 +/- 0.000589432
+       Scattering Rate                      0.139609 +/- 0.000589419
+       Absorption Rate                      3.22071e-06 +/- 1.35867e-08
+   Incoming Energy [11481.53621496884, 13182.567385564047)
+     Total Material
+       Total Reaction Rate                  0.139818 +/- 0.000523825
+       Scattering Rate                      0.139815 +/- 0.000523814
+       Absorption Rate                      3.00992e-06 +/- 1.12896e-08
+   Incoming Energy [13182.567385564047, 15135.612484362071)
+     Total Material
+       Total Reaction Rate                  0.140386 +/- 0.000575664
+       Scattering Rate                      0.140383 +/- 0.000575652
+       Absorption Rate                      2.82329e-06 +/- 1.15989e-08
+   Incoming Energy [15135.612484362071, 17378.00828749376)
+     Total Material
+       Total Reaction Rate                  0.140202 +/- 0.000512206
+       Scattering Rate                      0.140199 +/- 0.000512197
+       Absorption Rate                      2.6347e-06 +/- 9.63277e-09
+   Incoming Energy [17378.00828749376, 19952.62314968875)
+     Total Material
+       Total Reaction Rate                  0.139993 +/- 0.00054218
+       Scattering Rate                      0.13999 +/- 0.00054217
+       Absorption Rate                      2.45853e-06 +/- 9.51156e-09
+   Incoming Energy [19952.62314968875, 22908.6765276777)
+     Total Material
+       Total Reaction Rate                  0.141237 +/- 0.000592554
+       Scattering Rate                      0.141235 +/- 0.000592544
+       Absorption Rate                      2.31936e-06 +/- 9.74118e-09
+   Incoming Energy [22908.6765276777, 26302.679918953814)
+     Total Material
+       Total Reaction Rate                  0.140311 +/- 0.000547525
+       Scattering Rate                      0.140309 +/- 0.000547517
+       Absorption Rate                      2.15642e-06 +/- 8.41205e-09
+   Incoming Energy [26302.679918953814, 30199.51720402019)
+     Total Material
+       Total Reaction Rate                  0.140944 +/- 0.00061901
+       Scattering Rate                      0.140942 +/- 0.000619001
+       Absorption Rate                      2.02859e-06 +/- 8.91626e-09
+   Incoming Energy [30199.51720402019, 34673.68504525309)
+     Total Material
+       Total Reaction Rate                  0.140623 +/- 0.000505009
+       Scattering Rate                      0.140621 +/- 0.000505002
+       Absorption Rate                      1.90147e-06 +/- 6.8258e-09
+   Incoming Energy [34673.68504525309, 39810.71705534969)
+     Total Material
+       Total Reaction Rate                  0.141264 +/- 0.000506982
+       Scattering Rate                      0.141262 +/- 0.000506976
+       Absorption Rate                      1.79234e-06 +/- 6.42482e-09
+   Incoming Energy [39810.71705534969, 45708.818961487515)
+     Total Material
+       Total Reaction Rate                  0.141145 +/- 0.000566406
+       Scattering Rate                      0.141143 +/- 0.000566399
+       Absorption Rate                      1.68255e-06 +/- 6.773e-09
+   Incoming Energy [45708.818961487515, 52480.746024977125)
+     Total Material
+       Total Reaction Rate                  0.14278 +/- 0.000541495
+       Scattering Rate                      0.142778 +/- 0.000541489
+       Absorption Rate                      1.60293e-06 +/- 6.07658e-09
+   Incoming Energy [52480.746024977125, 60255.958607435685)
+     Total Material
+       Total Reaction Rate                  0.14315 +/- 0.000553828
+       Scattering Rate                      0.143149 +/- 0.000553822
+       Absorption Rate                      1.51747e-06 +/- 5.86044e-09
+   Incoming Energy [60255.958607435685, 69183.09709189362)
+     Total Material
+       Total Reaction Rate                  0.144323 +/- 0.00054124
+       Scattering Rate                      0.144322 +/- 0.000541235
+       Absorption Rate                      1.44851e-06 +/- 5.43917e-09
+   Incoming Energy [69183.09709189362, 79432.82347242821)
+     Total Material
+       Total Reaction Rate                  0.14442 +/- 0.000492549
+       Scattering Rate                      0.144418 +/- 0.000492544
+       Absorption Rate                      1.37828e-06 +/- 4.70412e-09
+   Incoming Energy [79432.82347242821, 91201.08393559078)
+     Total Material
+       Total Reaction Rate                  0.14468 +/- 0.000573683
+       Scattering Rate                      0.144679 +/- 0.000573678
+       Absorption Rate                      1.31884e-06 +/- 5.2284e-09
+   Incoming Energy [91201.08393559078, 104712.85480508985)
+     Total Material
+       Total Reaction Rate                  0.145517 +/- 0.000452383
+       Scattering Rate                      0.145516 +/- 0.000452379
+       Absorption Rate                      1.27503e-06 +/- 3.96355e-09
+   Incoming Energy [104712.85480508985, 120226.4434617413)
+     Total Material
+       Total Reaction Rate                  0.146817 +/- 0.00057358
+       Scattering Rate                      0.146816 +/- 0.000573575
+       Absorption Rate                      1.24573e-06 +/- 4.86281e-09
+   Incoming Energy [120226.4434617413, 138038.4264602881)
+     Total Material
+       Total Reaction Rate                  0.14744 +/- 0.000548805
+       Scattering Rate                      0.147438 +/- 0.0005488
+       Absorption Rate                      1.22165e-06 +/- 4.54824e-09
+   Incoming Energy [138038.4264602881, 158489.3192461111)
+     Total Material
+       Total Reaction Rate                  0.147426 +/- 0.00051594
+       Scattering Rate                      0.147425 +/- 0.000515936
+       Absorption Rate                      1.20594e-06 +/- 4.22244e-09
+   Incoming Energy [158489.3192461111, 181970.08586099825)
+     Total Material
+       Total Reaction Rate                  0.149083 +/- 0.000551128
+       Scattering Rate                      0.149082 +/- 0.000551124
+       Absorption Rate                      1.22011e-06 +/- 4.51103e-09
+   Incoming Energy [181970.08586099825, 208929.6130854041)
+     Total Material
+       Total Reaction Rate                  0.150488 +/- 0.000514969
+       Scattering Rate                      0.150487 +/- 0.000514965
+       Absorption Rate                      1.2508e-06 +/- 4.28251e-09
+   Incoming Energy [208929.6130854041, 239883.29190194848)
+     Total Material
+       Total Reaction Rate                  0.152012 +/- 0.000554622
+       Scattering Rate                      0.15201 +/- 0.000554617
+       Absorption Rate                      1.30982e-06 +/- 4.78296e-09
+   Incoming Energy [239883.29190194848, 275422.87033381633)
+     Total Material
+       Total Reaction Rate                  0.15517 +/- 0.000542956
+       Scattering Rate                      0.155168 +/- 0.000542951
+       Absorption Rate                      1.41685e-06 +/- 4.96533e-09
+   Incoming Energy [275422.87033381633, 316227.7660168379)
+     Total Material
+       Total Reaction Rate                  0.160729 +/- 0.000510106
+       Scattering Rate                      0.160727 +/- 0.0005101
+       Absorption Rate                      1.61303e-06 +/- 5.14555e-09
+   Incoming Energy [316227.7660168379, 363078.0547701003)
+     Total Material
+       Total Reaction Rate                  0.169605 +/- 0.000546782
+       Scattering Rate                      0.169603 +/- 0.000546776
+       Absorption Rate                      1.9959e-06 +/- 6.46878e-09
+   Incoming Energy [363078.0547701003, 416869.38347033464)
+     Total Material
+       Total Reaction Rate                  0.171302 +/- 0.000648515
+       Scattering Rate                      0.171299 +/- 0.000648504
+       Absorption Rate                      2.71787e-06 +/- 1.03205e-08
+   Incoming Energy [416869.38347033464, 478630.092322638)
+     Total Material
+       Total Reaction Rate                  0.194702 +/- 0.000664881
+       Scattering Rate                      0.1947 +/- 0.000664874
+       Absorption Rate                      1.88813e-06 +/- 7.61541e-09
+   Incoming Energy [478630.092322638, 549540.8738576248)
+     Total Material
+       Total Reaction Rate                  0.1687 +/- 0.000640401
+       Scattering Rate                      0.168699 +/- 0.000640398
+       Absorption Rate                      8.67519e-07 +/- 3.34389e-09
+   Incoming Energy [549540.8738576248, 630957.3444801917)
+     Total Material
+       Total Reaction Rate                  0.164031 +/- 0.000555442
+       Scattering Rate                      0.16403 +/- 0.000555438
+       Absorption Rate                      1.15091e-06 +/- 3.89457e-09
+   Incoming Energy [630957.3444801917, 724435.9600749891)
+     Total Material
+       Total Reaction Rate                  0.166986 +/- 0.000574148
+       Scattering Rate                      0.166984 +/- 0.000574144
+       Absorption Rate                      1.33988e-06 +/- 4.60254e-09
+   Incoming Energy [724435.9600749891, 831763.7711026708)
+     Total Material
+       Total Reaction Rate                  0.184774 +/- 0.000603043
+       Scattering Rate                      0.184772 +/- 0.000603038
+       Absorption Rate                      1.51883e-06 +/- 4.96408e-09
+   Incoming Energy [831763.7711026708, 954992.5860214368)
+     Total Material
+       Total Reaction Rate                  0.173416 +/- 0.000630039
+       Scattering Rate                      0.173415 +/- 0.000630034
+       Absorption Rate                      1.41579e-06 +/- 5.14704e-09
+   Incoming Energy [954992.5860214368, 1096478.196143183)
+     Total Material
+       Total Reaction Rate                  0.178952 +/- 0.000651826
+       Scattering Rate                      0.178951 +/- 0.00065182
+       Absorption Rate                      1.58402e-06 +/- 5.77713e-09
+   Incoming Energy [1096478.196143183, 1258925.411794166)
+     Total Material
+       Total Reaction Rate                  0.172843 +/- 0.000604398
+       Scattering Rate                      0.172841 +/- 0.000604392
+       Absorption Rate                      1.57994e-06 +/- 5.52318e-09
+   Incoming Energy [1258925.411794166, 1445439.770745928)
+     Total Material
+       Total Reaction Rate                  0.186653 +/- 0.000675256
+       Scattering Rate                      0.186651 +/- 0.000675251
+       Absorption Rate                      1.608e-06 +/- 5.6498e-09
+   Incoming Energy [1445439.770745928, 1659586.9074375562)
+     Total Material
+       Total Reaction Rate                  0.219895 +/- 0.000715772
+       Scattering Rate                      0.219892 +/- 0.000715762
+       Absorption Rate                      3.13048e-06 +/- 1.13804e-08
+   Incoming Energy [1659586.9074375562, 1905460.7179632443)
+     Total Material
+       Total Reaction Rate                  0.247281 +/- 0.000680508
+       Scattering Rate                      0.247268 +/- 0.000680562
+       Absorption Rate                      1.2642e-05 +/- 4.80221e-07
+   Incoming Energy [1905460.7179632443, 2187761.623949552)
+     Total Material
+       Total Reaction Rate                  1.10078 +/- 0.00110809
+       Scattering Rate                      1.10077 +/- 0.00110808
+       Absorption Rate                      1.52289e-05 +/- 1.5217e-08
+   Incoming Energy [2187761.623949552, 2511886.4315095823)
+     Total Material
+       Total Reaction Rate                  0 +/- 0
+       Scattering Rate                      0 +/- 0
+       Absorption Rate                      0 +/- 0
+   Incoming Energy [2511886.4315095823, 2884031.5031266)
+     Total Material
+       Total Reaction Rate                  0 +/- 0
+       Scattering Rate                      0 +/- 0
+       Absorption Rate                      0 +/- 0
+   Incoming Energy [2884031.5031266, 3311311.2148259077)
+     Total Material
+       Total Reaction Rate                  0 +/- 0
+       Scattering Rate                      0 +/- 0
+       Absorption Rate                      0 +/- 0
+   Incoming Energy [3311311.2148259077, 3801893.9632056127)
+     Total Material
+       Total Reaction Rate                  0 +/- 0
+       Scattering Rate                      0 +/- 0
+       Absorption Rate                      0 +/- 0
+   Incoming Energy [3801893.9632056127, 4365158.322401647)
+     Total Material
+       Total Reaction Rate                  0 +/- 0
+       Scattering Rate                      0 +/- 0
+       Absorption Rate                      0 +/- 0
+   Incoming Energy [4365158.322401647, 5011872.336272715)
+     Total Material
+       Total Reaction Rate                  0 +/- 0
+       Scattering Rate                      0 +/- 0
+       Absorption Rate                      0 +/- 0
+   Incoming Energy [5011872.336272715, 5754399.373371567)
+     Total Material
+       Total Reaction Rate                  0 +/- 0
+       Scattering Rate                      0 +/- 0
+       Absorption Rate                      0 +/- 0
+   Incoming Energy [5754399.373371567, 6606934.480075965)
+     Total Material
+       Total Reaction Rate                  0 +/- 0
+       Scattering Rate                      0 +/- 0
+       Absorption Rate                      0 +/- 0
+   Incoming Energy [6606934.480075965, 7585775.750291821)
+     Total Material
+       Total Reaction Rate                  0 +/- 0
+       Scattering Rate                      0 +/- 0
+       Absorption Rate                      0 +/- 0
+   Incoming Energy [7585775.750291821, 8709635.899560796)
+     Total Material
+       Total Reaction Rate                  0 +/- 0
+       Scattering Rate                      0 +/- 0
+       Absorption Rate                      0 +/- 0
+   Incoming Energy [8709635.899560796, 10000000)
+     Total Material
+       Total Reaction Rate                  0 +/- 0
+       Scattering Rate                      0 +/- 0
+       Absorption Rate                      0 +/- 0
+ =================>     TALLY 8: REACTION RATES SPAT     <==================
+
+ Mesh Index (1, 1, 1)
+   Total Material
+     Total Reaction Rate                  0.467296 +/- 0.00151621
+     Scattering Rate                      0.466433 +/- 0.00150726
+     Absorption Rate                      0.000862565 +/- 9.23329e-06
+ Mesh Index (2, 1, 1)
+   Total Material
+     Total Reaction Rate                  1.53937 +/- 0.00594125
+     Scattering Rate                      1.53348 +/- 0.00590634
+     Absorption Rate                      0.00589152 +/- 3.55095e-05
+ Mesh Index (3, 1, 1)
+   Total Material
+     Total Reaction Rate                  3.31618 +/- 0.0101959
+     Scattering Rate                      3.30125 +/- 0.0101351
+     Absorption Rate                      0.0149256 +/- 6.14282e-05
+ Mesh Index (4, 1, 1)
+   Total Material
+     Total Reaction Rate                  5.4362 +/- 0.0156725
+     Scattering Rate                      5.40988 +/- 0.0155801
+     Absorption Rate                      0.0263223 +/- 9.30387e-05
+ Mesh Index (5, 1, 1)
+   Total Material
+     Total Reaction Rate                  7.57065 +/- 0.0163747
+     Scattering Rate                      7.53238 +/- 0.0162774
+     Absorption Rate                      0.0382737 +/- 9.81081e-05
+ Mesh Index (6, 1, 1)
+   Total Material
+     Total Reaction Rate                  9.4743 +/- 0.018456
+     Scattering Rate                      9.42493 +/- 0.0183455
+     Absorption Rate                      0.0493671 +/- 0.000111316
+ Mesh Index (7, 1, 1)
+   Total Material
+     Total Reaction Rate                  10.9577 +/- 0.0194687
+     Scattering Rate                      10.8993 +/- 0.0193511
+     Absorption Rate                      0.058328 +/- 0.000118373
+ Mesh Index (8, 1, 1)
+   Total Material
+     Total Reaction Rate                  11.9572 +/- 0.021959
+     Scattering Rate                      11.8925 +/- 0.021828
+     Absorption Rate                      0.0647309 +/- 0.000131823
+ Mesh Index (9, 1, 1)
+   Total Material
+     Total Reaction Rate                  12.4559 +/- 0.0224587
+     Scattering Rate                      12.3875 +/- 0.0223208
+     Absorption Rate                      0.0683064 +/- 0.000138951
+ Mesh Index (10, 1, 1)
+   Total Material
+     Total Reaction Rate                  12.4627 +/- 0.0220136
+     Scattering Rate                      12.3937 +/- 0.0218797
+     Absorption Rate                      0.0690335 +/- 0.000134689
+ Mesh Index (11, 1, 1)
+   Total Material
+     Total Reaction Rate                  12.0746 +/- 0.0218389
+     Scattering Rate                      12.0072 +/- 0.0217068
+     Absorption Rate                      0.067442 +/- 0.000132855
+ Mesh Index (12, 1, 1)
+   Total Material
+     Total Reaction Rate                  11.427 +/- 0.0202743
+     Scattering Rate                      11.3627 +/- 0.0201503
+     Absorption Rate                      0.0642565 +/- 0.000124793
+ Mesh Index (13, 1, 1)
+   Total Material
+     Total Reaction Rate                  10.5366 +/- 0.0193069
+     Scattering Rate                      10.4771 +/- 0.019188
+     Absorption Rate                      0.0595256 +/- 0.000119763
+ Mesh Index (14, 1, 1)
+   Total Material
+     Total Reaction Rate                  9.50906 +/- 0.0188878
+     Scattering Rate                      9.45513 +/- 0.0187738
+     Absorption Rate                      0.0539299 +/- 0.000114784
+ Mesh Index (15, 1, 1)
+   Total Material
+     Total Reaction Rate                  8.39622 +/- 0.0181921
+     Scattering Rate                      8.34847 +/- 0.0180826
+     Absorption Rate                      0.0477568 +/- 0.000110156
+ Mesh Index (16, 1, 1)
+   Total Material
+     Total Reaction Rate                  7.18336 +/- 0.0174833
+     Scattering Rate                      7.14246 +/- 0.0173778
+     Absorption Rate                      0.0408987 +/- 0.000106047
+ Mesh Index (17, 1, 1)
+   Total Material
+     Total Reaction Rate                  5.93773 +/- 0.0158235
+     Scattering Rate                      5.90393 +/- 0.0157271
+     Absorption Rate                      0.0338053 +/- 9.69295e-05
+ Mesh Index (18, 1, 1)
+   Total Material
+     Total Reaction Rate                  4.62231 +/- 0.0135955
+     Scattering Rate                      4.59609 +/- 0.0135134
+     Absorption Rate                      0.0262239 +/- 8.27574e-05
+ Mesh Index (19, 1, 1)
+   Total Material
+     Total Reaction Rate                  3.21009 +/- 0.0108187
+     Scattering Rate                      3.19205 +/- 0.0107533
+     Absorption Rate                      0.0180343 +/- 6.59147e-05
+ Mesh Index (20, 1, 1)
+   Total Material
+     Total Reaction Rate                  1.57409 +/- 0.00565895
+     Scattering Rate                      1.56559 +/- 0.00562439
+     Absorption Rate                      0.00850006 +/- 3.50235e-05
+ =======================>     TALLY 9: LEAKAGE     <========================
+
+ Surface 1
+   Total Material
+     Current                              0.183268 +/- 0.000362485

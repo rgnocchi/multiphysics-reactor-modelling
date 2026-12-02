@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<model>
+  <materials>
+    <material id="13" name="UO2 fuel" depletable="true" temperature="900.0">
+      <density value="10.4" units="g/cm3"/>
+      <nuclide name="U234" ao="0.0002714687807976247"/>
+      <nuclide name="U235" ao="0.030371951808732825"/>
+      <nuclide name="U238" ao="0.9692174612830511"/>
+      <nuclide name="U236" ao="0.00013911812741848606"/>
+      <nuclide name="O16" ao="1.9952412"/>
+      <nuclide name="O17" ao="0.000758"/>
+      <nuclide name="O18" ao="0.0040008"/>
+    </material>
+    <material id="14" name="Helium gap" temperature="600.0">
+      <density value="0.001" units="g/cm3"/>
+      <nuclide name="He4" ao="1.0"/>
+    </material>
+    <material id="15" name="Zirconium cladding" temperature="600.0">
+      <density value="6.55" units="g/cm3"/>
+      <nuclide name="Zr90" ao="0.5145"/>
+      <nuclide name="Zr91" ao="0.1122"/>
+      <nuclide name="Zr92" ao="0.1715"/>
+      <nuclide name="Zr94" ao="0.1738"/>
+      <nuclide name="Zr96" ao="0.028"/>
+    </material>
+    <material id="16" name="Light water" temperature="600.0">
+      <density value="0.74" units="g/cm3"/>
+      <nuclide name="H1" ao="2.0"/>
+      <nuclide name="O16" ao="1.0"/>
+      <sab name="c_H_in_H2O"/>
+    </material>
+  </materials>
+  <geometry>
+    <cell id="9" name="Fuel" material="13" region="-15" universe="3"/>
+    <cell id="10" name="Gap" material="14" region="15 -16" universe="3"/>
+    <cell id="11" name="Cladding" material="15" region="16 -17" universe="3"/>
+    <cell id="12" name="Moderator" material="16" region="17 18 -19 20 -21" universe="3"/>
+    <surface id="15" type="z-cylinder" coeffs="0.0 0.0 0.4096"/>
+    <surface id="16" type="z-cylinder" coeffs="0.0 0.0 0.418"/>
+    <surface id="17" type="z-cylinder" coeffs="0.0 0.0 0.475"/>
+    <surface id="18" type="x-plane" boundary="reflective" coeffs="-0.63"/>
+    <surface id="19" type="x-plane" boundary="reflective" coeffs="0.63"/>
+    <surface id="20" type="y-plane" boundary="reflective" coeffs="-0.63"/>
+    <surface id="21" type="y-plane" boundary="reflective" coeffs="0.63"/>
+  </geometry>
+  <settings>
+    <run_mode>eigenvalue</run_mode>
+    <particles>10000</particles>
+    <batches>150</batches>
+    <inactive>50</inactive>
+    <generations_per_batch>1</generations_per_batch>
+    <source type="independent" strength="1.0" particle="neutron">
+      <space type="box">
+        <parameters>-0.63 -0.63 -0.5 0.63 0.63 0.5</parameters>
+      </space>
+      <constraints>
+        <fissionable>true</fissionable>
+      </constraints>
+    </source>
+    <entropy_mesh>3</entropy_mesh>
+    <mesh id="3">
+      <dimension>20 20</dimension>
+      <lower_left>-0.63 -0.63</lower_left>
+      <upper_right>0.63 0.63</upper_right>
+    </mesh>
+  </settings>
+  </model>
