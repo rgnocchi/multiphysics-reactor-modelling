@@ -1,6 +1,6 @@
  ===================>     TALLY 1: NEUTRON SPECTRUM     <===================
 
- Cell 1
+ Cell 2
    Incoming Energy [1e-05, 1.1481536214968817e-05)
      Total Material
        Flux                                 1.1454e-06 +/- 2.42563e-07
@@ -601,16 +601,16 @@
    Incoming Energy [8709635.899560796, 10000000)
      Total Material
        Flux                                 0 +/- 0
- ====================>     TALLY 6: REACTION RATES     <====================
+ ====================>     TALLY 2: REACTION RATES     <====================
 
- Cell 1
+ Cell 2
    Total Material
      Total Reaction Rate                  150.109 +/- 0.132455
      Scattering Rate                      149.292 +/- 0.131643
      Absorption Rate                      0.816415 +/- 0.000814588
- =================>     TALLY 7: REACTION RATES BINS     <==================
+ =================>     TALLY 3: REACTION RATES BINS     <==================
 
- Cell 1
+ Cell 2
    Incoming Energy [1e-05, 1.1481536214968817e-05)
      Total Material
        Total Reaction Rate                  4.07442e-05 +/- 8.63541e-06
@@ -1611,7 +1611,7 @@
        Total Reaction Rate                  0 +/- 0
        Scattering Rate                      0 +/- 0
        Absorption Rate                      0 +/- 0
- =================>     TALLY 8: REACTION RATES SPAT     <==================
+ =================>     TALLY 4: REACTION RATES SPAT     <==================
 
  Mesh Index (1, 1, 1)
    Total Material
@@ -1713,8 +1713,8 @@
      Total Reaction Rate                  1.57409 +/- 0.00565895
      Scattering Rate                      1.56559 +/- 0.00562439
      Absorption Rate                      0.00850006 +/- 3.50235e-05
- =======================>     TALLY 9: LEAKAGE     <========================
+ =======================>     TALLY 5: LEAKAGE     <========================
 
- Surface 1
+ Surface 2
    Total Material
      Current                              0.183268 +/- 0.000362485

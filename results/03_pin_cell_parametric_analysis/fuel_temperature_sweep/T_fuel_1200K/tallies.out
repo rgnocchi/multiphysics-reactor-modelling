@@ -1,6 +1,6 @@
  ===================>     TALLY 13: NEUTRON SPECTRA     <===================
 
- Cell 33
+ Cell 17
    Incoming Energy [1e-05, 1.153453257821093e-05)
      Total Material
        Flux                                 0 +/- 0
@@ -601,7 +601,7 @@
    Incoming Energy [21777097.723531548, 25118864.315095823)
      Total Material
        Flux                                 0 +/- 0
- Cell 34
+ Cell 18
    Incoming Energy [1e-05, 1.153453257821093e-05)
      Total Material
        Flux                                 0 +/- 0
@@ -1202,7 +1202,7 @@
    Incoming Energy [21777097.723531548, 25118864.315095823)
      Total Material
        Flux                                 0 +/- 0
- Cell 35
+ Cell 19
    Incoming Energy [1e-05, 1.153453257821093e-05)
      Total Material
        Flux                                 0 +/- 0
@@ -1803,7 +1803,7 @@
    Incoming Energy [21777097.723531548, 25118864.315095823)
      Total Material
        Flux                                 0 +/- 0
- Cell 36
+ Cell 20
    Incoming Energy [1e-05, 1.153453257821093e-05)
      Total Material
        Flux                                 4.6316e-08 +/- 2.84261e-08
@@ -2406,7 +2406,7 @@
        Flux                                 0 +/- 0
  ===================>     TALLY 14: REACTION RATES     <====================
 
- Cell 33
+ Cell 17
    Total Material
      Total Reaction Rate                  6.91897 +/- 0.00253277
      Scattering Rate                      5.96712 +/- 0.00215979
@@ -2414,7 +2414,7 @@
      Fission Rate                         0.530191 +/- 0.000414122
      Nu-Fission Rate                      1.29984 +/- 0.0010074
      (n,gamma)                            0.419321 +/- 0.000304394
- Cell 34
+ Cell 18
    Total Material
      Total Reaction Rate                  0.000172957 +/- 1.03835e-07
      Scattering Rate                      0.000172957 +/- 1.03835e-07
@@ -2422,7 +2422,7 @@
      Fission Rate                         0 +/- 0
      Nu-Fission Rate                      0 +/- 0
      (n,gamma)                            0 +/- 0
- Cell 35
+ Cell 19
    Total Material
      Total Reaction Rate                  1.41662 +/- 0.000537848
      Scattering Rate                      1.40778 +/- 0.000533323
@@ -2430,7 +2430,7 @@
      Fission Rate                         0 +/- 0
      Nu-Fission Rate                      0 +/- 0
      (n,gamma)                            0.008831 +/- 1.50155e-05
- Cell 36
+ Cell 20
    Total Material
      Total Reaction Rate                  20.9214 +/- 0.00843142
      Scattering Rate                      20.8809 +/- 0.00840356
@@ -2440,7 +2440,7 @@
      (n,gamma)                            0.0386061 +/- 3.2408e-05
  ===========>     TALLY 15: ENERGY-DEPENDENT REACTION RATES     <===========
 
- Cell 33
+ Cell 17
    Incoming Energy [1e-05, 1.153453257821093e-05)
      Total Material
        Scattering Rate                      0 +/- 0
@@ -3841,7 +3841,7 @@
        Fission Rate                         0 +/- 0
        Nu-Fission Rate                      0 +/- 0
        (n,gamma)                            0 +/- 0
- Cell 34
+ Cell 18
    Incoming Energy [1e-05, 1.153453257821093e-05)
      Total Material
        Scattering Rate                      0 +/- 0
@@ -5242,7 +5242,7 @@
        Fission Rate                         0 +/- 0
        Nu-Fission Rate                      0 +/- 0
        (n,gamma)                            0 +/- 0
- Cell 35
+ Cell 19
    Incoming Energy [1e-05, 1.153453257821093e-05)
      Total Material
        Scattering Rate                      0 +/- 0
@@ -6643,7 +6643,7 @@
        Fission Rate                         0 +/- 0
        Nu-Fission Rate                      0 +/- 0
        (n,gamma)                            0 +/- 0
- Cell 36
+ Cell 20
    Incoming Energy [1e-05, 1.153453257821093e-05)
      Total Material
        Scattering Rate                      4.68106e-06 +/- 2.89906e-06
